@@ -1470,5 +1470,10 @@
     44.4361414,
     26.102684,
     "city_fallback"
+  ],
+  "Botoșani::bucuresti": [
+    44.3950829,
+    26.0430456,
+    "nominatim"
   ]
 }
