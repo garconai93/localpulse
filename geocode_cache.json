@@ -1480,5 +1480,15 @@
     45.6525105,
     25.6105654,
     "city_fallback"
+  ],
+  "MINA Iași::bucuresti": [
+    44.4361414,
+    26.102684,
+    "city_fallback"
+  ],
+  "Hotel Mandachi::suceava": [
+    47.621701,
+    26.240242,
+    "nominatim"
   ]
 }
