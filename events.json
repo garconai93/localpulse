@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02",
-  "last_scraped": "2026-12-02",
+  "generated_at": "2026-12-03",
+  "last_scraped": "2026-12-03",
   "cities": [
     {
       "slug": "alba-iulia",
@@ -1843,7 +1843,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-caritabil-simfonia-inc-0016.png",
           "lat": 46.166667,
-          "lon": 21.316667
+          "lon": 21.316667,
+          "past": true
         },
         {
           "id": "zsn-antonio-vivaldi-un-cr-ciun-bar-0003",
@@ -6524,7 +6525,8 @@
           "image": "events-images/zsn-concert-omagiu-nicolas-simion--0002.webp",
           "lat": 45.6427,
           "lon": 25.5887,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "zsn-gala-c-ntecelor-de-munte-invit-0039",
@@ -60811,7 +60813,8 @@
           "organizer": "zilesinopti.ro",
           "image": "",
           "lat": 46.564626,
-          "lon": 26.909858
+          "lon": 26.909858,
+          "past": true
         },
         {
           "id": "zsn-concert-aniversar-byron-20-de--0008",
@@ -60836,7 +60839,8 @@
           "image": "events-images/zsn-concert-aniversar-byron-20-de--0008.png",
           "lat": 44.4355973,
           "lon": 26.0969873,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "zsn-o-veste-minunat-concert-paula--0008",
@@ -60861,7 +60865,8 @@
           "image": "events-images/zsn-o-veste-minunat-concert-paula--0008.png",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-targu-mures-concert-pinkpool-n-0010",
@@ -60886,7 +60891,8 @@
           "image": "events-images/zsn-targu-mures-concert-pinkpool-n-0010.png",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-b-rsony-b-lint-s-a-magyar-rhap-0022",
@@ -60911,7 +60917,8 @@
           "image": "events-images/zsn-b-rsony-b-lint-s-a-magyar-rhap-0022.jpg",
           "lat": 44.3963717,
           "lon": 26.0566797,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "zsn-luis-gabriel-orchestra-diamant-0101",
@@ -60935,7 +60942,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-luis-gabriel-orchestra-diamant-0101.jpg",
           "lat": 44.476513,
-          "lon": 26.076153
+          "lon": 26.076153,
+          "past": true
         },
         {
           "id": "zsn-stoned-jesus-si-monolord-la-qu-0118",
@@ -60959,7 +60967,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-stoned-jesus-si-monolord-la-qu-0118.png",
           "lat": 44.437414,
-          "lon": 26.059285
+          "lon": 26.059285,
+          "past": true
         },
         {
           "id": "zsn-concert-directia-5-turneu-100--0023",
@@ -60983,7 +60992,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-directia-5-turneu-100--0023.jpg",
           "lat": 45.450706,
-          "lon": 28.054352
+          "lon": 28.054352,
+          "past": true
         },
         {
           "id": "zsn-regal-vienez-concert-extraordi-0071",
@@ -61007,7 +61017,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-regal-vienez-concert-extraordi-0071.jpg",
           "lat": 47.145839,
-          "lon": 27.593917
+          "lon": 27.593917,
+          "past": true
         },
         {
           "id": "zsn-artur-menezes-la-the-pub-unive-0036",
@@ -61032,7 +61043,8 @@
           "image": "events-images/zsn-artur-menezes-la-the-pub-unive-0036.webp",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "zsn-holy-molly-lansare-aproape-exp-0080",
@@ -61056,7 +61068,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-holy-molly-lansare-aproape-exp-0080.jpg",
           "lat": 44.414925,
-          "lon": 26.092052
+          "lon": 26.092052,
+          "past": true
         },
         {
           "id": "zsn-live-byron-20-years-anniversar-0102",
@@ -61081,7 +61094,8 @@
           "image": "events-images/zsn-live-byron-20-years-anniversar-0102.jpg",
           "lat": 44.4355973,
           "lon": 26.0969873,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "sorina-0735",
@@ -70811,7 +70825,8 @@
           "map_url": "https://maps.google.com/?q=Fairy+Forest+Clinceni+București",
           "organizer": "stiudelasorina.ro",
           "lat": 44.4268,
-          "lon": 26.1025
+          "lon": 26.1025,
+          "past": true
         },
         {
           "id": "sorina-0212",
@@ -80203,7 +80218,8 @@
           "image": "events-images/zsn-ansamblul-etnofolcloric-pl-ie--0041.jpg",
           "lat": 44.1767161,
           "lon": 28.6507598,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-alternosfera-drumuri-cu-cruci--0062",
@@ -80228,6 +80244,39 @@
           "image": "events-images/zsn-alternosfera-drumuri-cu-cruci--0062.jpg",
           "lat": 44.174519,
           "lon": 28.645236
+        },
+        {
+          "id": "con-mamaia-dan-badea-rau-vegan-133-5442",
+          "title": "PROMOVAT Mamaia: Dan Badea - rău vegan! Vi, 4 dec Harlequin by the Sea · Constanta",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-04",
+          "time": "20:00",
+          "venue": "loc în Constanța",
+          "address": "loc în Constanța",
+          "price": "paid",
+          "price_value": 60,
+          "source": "iabilet",
+          "url": "https://m.iabilet.ro/bilete-mamaia-dan-badea-rau-vegan-133961/?ica_source=TownPagePromoted&ica_medium=mobile&ica_campaign=constanta&ica_term=",
+          "image": "",
+          "description": "PROMOVAT Mamaia: Dan Badea - rău vegan! Vi, 4 dec Harlequin by the Sea · Constanta — eveniment la locație necunoscută din Constanța.",
+          "highlights": [
+            "dată: 2026-12-04",
+            "ora: 20:00",
+            "categorie: concert"
+          ],
+          "duration": "1h 30min",
+          "age": "All ages",
+          "tags": [
+            "concert",
+            "constanta"
+          ],
+          "map_url": "https://maps.google.com/?q=Constanța",
+          "organizer": "iabilet.ro",
+          "scraped_at": "2026-12-03",
+          "lat": 44.1767161,
+          "lon": 28.6507598,
+          "geocode_quality": "city_fallback"
         },
         {
           "id": "zsn-voltaj-14-ani-music-for-autism-0060",
@@ -85614,7 +85663,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-sub-fereastr-la-om-bun-suzana--0084.jpg",
           "lat": 47.169336,
-          "lon": 27.579927
+          "lon": 27.579927,
+          "past": true
         },
         {
           "id": "zsn-raoul-de-dragul-tau-iasi-0032",
@@ -89385,7 +89435,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-ploiesti-apollo-quartet-la-muz-0016.jpg",
           "lat": 44.937793,
-          "lon": 26.025779
+          "lon": 26.025779,
+          "past": true
         }
       ]
     },
@@ -99354,6 +99405,32 @@
           "past": true
         },
         {
+          "id": "sorina-0009",
+          "title": "Joacă liberă",
+          "category": "family",
+          "vibe": "family",
+          "date": "2026-12-03",
+          "time": "10:00",
+          "venue": "Little Ones KIDS-PLAY-CAFE",
+          "address": "Strada Erou Iancu Nicolae 67, Voluntari 077190, Voluntari",
+          "price": "paid",
+          "price_value": 75,
+          "source": "stiudelasorina",
+          "url": "https://stiudelasorina.ro/event/joaca-libera-8/",
+          "description": "O nouă săptămână de joacă și voie bună la Little Ones! ✨ Cei mici se răsfață cu un babyccino, iar părinții își iau doza de relaxare cu o cafea aromată. ☕️ 🕙 Program: Luni & Marți – închis Miercuri-Duminică • 10:00–21:00 💛 Vă așteptăm cu drag! 📞 Sună-ne la 0741 561 840",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [
+            "play-session"
+          ],
+          "image": "https://stiudelasorina.ro/wp-content/uploads/2026/06/475235771_17930281025996361_3464651805394407268_n.jpg",
+          "map_url": "https://maps.google.com/?q=Little+Ones+KIDS-PLAY-CAFE+Voluntari",
+          "organizer": "stiudelasorina.ro",
+          "lat": 44.4268,
+          "lon": 26.1025
+        },
+        {
           "id": "sorina-0518",
           "title": "Gingerbread House Decorating Party",
           "category": "family",
@@ -99375,6 +99452,58 @@
             "play-session"
           ],
           "image": "https://stiudelasorina.ro/wp-content/uploads/2026/11/Screenshot-2026-11-14-090334.png",
+          "map_url": "https://maps.google.com/?q=Little+Ones+KIDS-PLAY-CAFE+Voluntari",
+          "organizer": "stiudelasorina.ro",
+          "lat": 44.4268,
+          "lon": 26.1025
+        },
+        {
+          "id": "sorina-0078",
+          "title": "Întâlnire cu Moș Nicolae",
+          "category": "family",
+          "vibe": "loud",
+          "date": "2026-12-04",
+          "time": "17:00",
+          "venue": "Dazzy",
+          "address": "Incinta Plaza Voluntari (fost magazin Flanco, Bulevardul Voluntari 80a, 077190 Voluntari, București",
+          "price": "paid",
+          "price_value": 150,
+          "source": "stiudelasorina",
+          "url": "https://stiudelasorina.ro/event/intalnire-cu-mos-nicolae/",
+          "description": "Pe 4 decembrie, de la ora 17:00, te invităm să pășești într-o lume de poveste și să-l întâlnești pe Moș Nicolae! ❤️ Pregătim pentru cei mici o seară specială, plină de colinde, zâmbete, bucurie și magie de iarnă ✨ O experiență de neuitat pentru copilul tău, într-un decor de poveste facut de @lili_stefan_baloane_si_vise ! 📍 Dazzy Playground 📅 Vineri, 4 decembrie ⏰ Ora 17:00 🎟️ Preț bilet: 150 lei ‼️ Acces exclusiv pe bază de rezervare Locurile sunt limitate, așa că rezervă din timp și oferă-i ...",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [
+            "play-session"
+          ],
+          "image": "https://stiudelasorina.ro/wp-content/uploads/2026/12/938500366_17911554468670478_3528800602194765727_n.jpg",
+          "map_url": "https://maps.google.com/?q=Dazzy+București",
+          "organizer": "stiudelasorina.ro",
+          "lat": 44.4268,
+          "lon": 26.1025
+        },
+        {
+          "id": "sorina-0111",
+          "title": "Joacă liberă",
+          "category": "family",
+          "vibe": "family",
+          "date": "2026-12-05",
+          "time": "10:00",
+          "venue": "Little Ones KIDS-PLAY-CAFE",
+          "address": "Strada Erou Iancu Nicolae 67, Voluntari 077190, Voluntari",
+          "price": "paid",
+          "price_value": 75,
+          "source": "stiudelasorina",
+          "url": "https://stiudelasorina.ro/event/joaca-libera-14/",
+          "description": "O nouă săptămână de joacă și voie bună la Little Ones! ✨ Cei mici se răsfață cu un babyccino, iar părinții își iau doza de relaxare cu o cafea aromată. ☕️ 🕙 Program: Luni & Marți – închis Miercuri-Duminică • 10:00–21:00 💛 Vă așteptăm cu drag! 📞 Sună-ne la 0741 561 840",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [
+            "play-session"
+          ],
+          "image": "https://stiudelasorina.ro/wp-content/uploads/2026/06/475235771_17930281025996361_3464651805394407268_n.jpg",
           "map_url": "https://maps.google.com/?q=Little+Ones+KIDS-PLAY-CAFE+Voluntari",
           "organizer": "stiudelasorina.ro",
           "lat": 44.4268,
@@ -99433,6 +99562,32 @@
           "lon": 26.1025
         },
         {
+          "id": "sorina-0233",
+          "title": "Joacă liberă",
+          "category": "family",
+          "vibe": "family",
+          "date": "2026-12-06",
+          "time": "10:00",
+          "venue": "Little Ones KIDS-PLAY-CAFE",
+          "address": "Strada Erou Iancu Nicolae 67, Voluntari 077190, Voluntari",
+          "price": "paid",
+          "price_value": 75,
+          "source": "stiudelasorina",
+          "url": "https://stiudelasorina.ro/event/joaca-libera-24/",
+          "description": "O nouă săptămână de joacă și voie bună la Little Ones! ✨ Cei mici se răsfață cu un babyccino, iar părinții își iau doza de relaxare cu o cafea aromată. ☕️ 🕙 Program: Luni & Marți – închis Miercuri-Duminică • 10:00–21:00 💛 Vă așteptăm cu drag! 📞 Sună-ne la 0741 561 840",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [
+            "play-session"
+          ],
+          "image": "https://stiudelasorina.ro/wp-content/uploads/2026/06/475235771_17930281025996361_3464651805394407268_n.jpg",
+          "map_url": "https://maps.google.com/?q=Little+Ones+KIDS-PLAY-CAFE+Voluntari",
+          "organizer": "stiudelasorina.ro",
+          "lat": 44.4268,
+          "lon": 26.1025
+        },
+        {
           "id": "sorina-0567",
           "title": "Operațiune Secretă: Poșta Moșului",
           "category": "family",
@@ -99461,7 +99616,7 @@
       ]
     }
   ],
-  "last_geocoded": "2026-12-02",
-  "last_recategorized": "2026-12-02",
-  "last_images_sync": "2026-12-02"
+  "last_geocoded": "2026-12-03",
+  "last_recategorized": "2026-12-03",
+  "last_images_sync": "2026-12-03"
 }
