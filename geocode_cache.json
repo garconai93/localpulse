@@ -1495,5 +1495,20 @@
     44.4725276,
     26.0849899,
     "nominatim"
+  ],
+  "Cafenea Baroque::bucuresti": [
+    44.4361414,
+    26.102684,
+    "city_fallback"
+  ],
+  "Teatrul Municipal &#8220;Matei Vișniec&#8221;::suceava": [
+    47.5326535,
+    25.8345939,
+    "city_fallback"
+  ],
+  "Casa de Cultură a Studenţilor Timișoara::timisoara": [
+    45.7452284,
+    21.2127989,
+    "nominatim"
   ]
 }
