@@ -1510,5 +1510,35 @@
     45.7452284,
     21.2127989,
     "nominatim"
+  ],
+  "Centrul Ceh::bucuresti": [
+    44.4337601,
+    26.101395,
+    "nominatim"
+  ],
+  "Artizan HUB::bucuresti": [
+    44.4361414,
+    26.102684,
+    "city_fallback"
+  ],
+  "Sala Polivalenta Focsani::bucuresti": [
+    44.4361414,
+    26.102684,
+    "city_fallback"
+  ],
+  "Casa Vikingilor Grigo::cluj-napoca": [
+    46.769379,
+    23.5899542,
+    "city_fallback"
+  ],
+  "Cazinoul din Constanța::constanta": [
+    44.2353585,
+    28.6260579,
+    "nominatim"
+  ],
+  "Thracvm RC::suceava": [
+    47.5326535,
+    25.8345939,
+    "city_fallback"
   ]
 }
