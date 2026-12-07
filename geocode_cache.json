@@ -1540,5 +1540,20 @@
     47.5326535,
     25.8345939,
     "city_fallback"
+  ],
+  "Biserica romano-catolică Sf. Petru și Pavel::brasov": [
+    45.6525105,
+    25.6105654,
+    "city_fallback"
+  ],
+  "Muzeul Județean Buzău::bucuresti": [
+    44.4361414,
+    26.102684,
+    "city_fallback"
+  ],
+  "Linotip &#8211; Centru Independent Coregrafic::bucuresti": [
+    44.4361414,
+    26.102684,
+    "city_fallback"
   ]
 }
