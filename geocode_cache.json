@@ -1555,5 +1555,20 @@
     44.4361414,
     26.102684,
     "city_fallback"
+  ],
+  "Centrul Multifuncțional Educativ pentru Tineret &#8222;Jean Constantin&#8221;::constanta": [
+    44.1767161,
+    28.6507598,
+    "city_fallback"
+  ],
+  "Muzeul Civilizaţiei Dacice şi Romane Deva::deva": [
+    45.885884,
+    22.898308,
+    "nominatim"
+  ],
+  "ONLINE Oradea::oradea": [
+    47.0549163,
+    21.9285231,
+    "city_fallback"
   ]
 }
