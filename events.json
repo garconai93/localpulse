@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12",
-  "last_scraped": "2026-12-12",
+  "generated_at": "2026-12-13",
+  "last_scraped": "2026-12-13",
   "cities": [
     {
       "slug": "alba-iulia",
@@ -2124,7 +2124,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-noaptea-de-a-fi-om-0026.webp",
           "lat": 46.166667,
-          "lon": 21.316667
+          "lon": 21.316667,
+          "past": true
         },
         {
           "id": "zsn-colind-m-colind-m-iarna-joi-17-0001",
@@ -7997,7 +7998,8 @@
           "image": "events-images/zsn-faust-x-live-band-0025.jpg",
           "lat": 45.6498717,
           "lon": 25.6110693,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "zsn-let-it-snow-petru-c-linescu-qu-0064",
@@ -8021,7 +8023,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-let-it-snow-petru-c-linescu-qu-0064.jpg",
           "lat": 45.660381,
-          "lon": 25.582291
+          "lon": 25.582291,
+          "past": true
         },
         {
           "id": "zsn-concert-maria-r-ducanu-soul-se-0032",
@@ -8046,7 +8049,8 @@
           "image": "events-images/zsn-concert-maria-r-ducanu-soul-se-0032.jpg",
           "lat": 45.6427,
           "lon": 25.5887,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "zsn-primii-pa-i-n-arta-pianului-0026",
@@ -68070,7 +68074,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-the-urs-0008.jpg",
           "lat": 44.857257,
-          "lon": 24.870106
+          "lon": 24.870106,
+          "past": true
         },
         {
           "id": "zsn-dj-always-tired-de-vivianit-0072",
@@ -68095,7 +68100,8 @@
           "image": "events-images/zsn-dj-always-tired-de-vivianit-0072.jpg",
           "lat": 44.4355973,
           "lon": 26.0969873,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "sorina-0686",
@@ -68122,7 +68128,8 @@
           "organizer": "stiudelasorina.ro",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "sorina-0743",
@@ -68149,7 +68156,8 @@
           "organizer": "stiudelasorina.ro",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "sorina-0695",
@@ -68176,7 +68184,8 @@
           "organizer": "stiudelasorina.ro",
           "lat": 44.4297201,
           "lon": 26.102347,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "sorina-0690",
@@ -68203,7 +68212,8 @@
           "organizer": "stiudelasorina.ro",
           "lat": 44.4331807,
           "lon": 26.1178526,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "sorina-0719",
@@ -68230,7 +68240,8 @@
           "organizer": "stiudelasorina.ro",
           "lat": 44.4284823,
           "lon": 26.035172,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "zsn-c-ntece-de-iarn-cu-mihai-napu--0051",
@@ -68254,7 +68265,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-c-ntece-de-iarn-cu-mihai-napu--0051.jpg",
           "lat": 44.677023,
-          "lon": 25.774439
+          "lon": 25.774439,
+          "past": true
         },
         {
           "id": "zsn-colinde-cu-zaraza-la-hanul-lui-0021",
@@ -68279,7 +68291,8 @@
           "image": "events-images/zsn-colinde-cu-zaraza-la-hanul-lui-0021.jpg",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-apa-s-mbetii-id-vid-album-list-0018",
@@ -68303,7 +68316,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-apa-s-mbetii-id-vid-album-list-0018.jpg",
           "lat": 44.443932,
-          "lon": 25.971693
+          "lon": 25.971693,
+          "past": true
         },
         {
           "id": "zsn-un-concert-8230-cu-un-pic-de-t-0019",
@@ -68328,7 +68342,8 @@
           "image": "events-images/zsn-un-concert-8230-cu-un-pic-de-t-0019.jpg",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-concert-de-colinde-0045",
@@ -68352,7 +68367,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-de-colinde-0045.jpg",
           "lat": 44.441199,
-          "lon": 26.097882
+          "lon": 26.097882,
+          "past": true
         },
         {
           "id": "zsn-bistrita-concert-extraordinar--0205",
@@ -68376,7 +68392,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-bistrita-concert-extraordinar--0205.png",
           "lat": 47.130318,
-          "lon": 24.499076
+          "lon": 24.499076,
+          "past": true
         },
         {
           "id": "zsn-apa-s-mbetii-8222-id-vid-album-0120",
@@ -68400,7 +68417,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-apa-s-mbetii-8222-id-vid-album-0120.jpg",
           "lat": 44.443932,
-          "lon": 25.971693
+          "lon": 25.971693,
+          "past": true
         },
         {
           "id": "zsn-andries-concertul-de-s-rb-tori-0095",
@@ -68424,7 +68442,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-andries-concertul-de-s-rb-tori-0095.png",
           "lat": 44.921651,
-          "lon": 25.998131
+          "lon": 25.998131,
+          "past": true
         },
         {
           "id": "zsn-concert-f-r-zah-r-tradi-ii-i-a-0022",
@@ -68448,7 +68467,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-f-r-zah-r-tradi-ii-i-a-0022.jpg",
           "lat": 44.913418,
-          "lon": 26.035009
+          "lon": 26.035009,
+          "past": true
         },
         {
           "id": "zsn-costel-biju-orchestra-live-la--0015",
@@ -68472,7 +68492,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-costel-biju-orchestra-live-la--0015.jpg",
           "lat": 44.476513,
-          "lon": 26.076153
+          "lon": 26.076153,
+          "past": true
         },
         {
           "id": "zsn-amphi3yo-3-years-of-amphitrio-0059",
@@ -68496,7 +68517,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-amphi3yo-3-years-of-amphitrio-0059.jpg",
           "lat": 44.414925,
-          "lon": 26.092052
+          "lon": 26.092052,
+          "past": true
         },
         {
           "id": "zsn-concert-the-urs-la-hard-rock-c-0005",
@@ -68520,7 +68542,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-the-urs-la-hard-rock-c-0005.webp",
           "lat": 44.444723,
-          "lon": 26.08565
+          "lon": 26.08565,
+          "past": true
         },
         {
           "id": "zsn-piatra-neamt-concert-de-colind-0023",
@@ -84975,7 +84998,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-keep-comin-x-borgore-0088.webp",
           "lat": 46.7675,
-          "lon": 23.572794
+          "lon": 23.572794,
+          "past": true
         },
         {
           "id": "zsn-mester-d-vid-aranykulcsocska-c-0060",
@@ -84999,7 +85023,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-mester-d-vid-aranykulcsocska-c-0060.jpg",
           "lat": 46.770897,
-          "lon": 23.584861
+          "lon": 23.584861,
+          "past": true
         },
         {
           "id": "zsn-chei-a-de-aur-sau-aventurile-l-0070",
@@ -85023,7 +85048,8 @@
           "organizer": "zilesinopti.ro",
           "image": "https://zilesinopti.ro/wp-content/uploads/2026/11/98082863-f1f5-4ba1-8037-bf9e3dfff354.jpg",
           "lat": 46.770897,
-          "lon": 23.584861
+          "lon": 23.584861,
+          "past": true
         },
         {
           "id": "zsn-paula-seling-magia-craciunului-0172",
@@ -85047,7 +85073,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-paula-seling-magia-craciunului-0172.webp",
           "lat": 46.774714,
-          "lon": 23.590197
+          "lon": 23.590197,
+          "past": true
         },
         {
           "id": "zsn-doomnezeu-my-gentle-new-angel--0085",
@@ -85071,7 +85098,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-doomnezeu-my-gentle-new-angel--0085.jpg",
           "lat": 46.7675,
-          "lon": 23.572794
+          "lon": 23.572794,
+          "past": true
         },
         {
           "id": "zsn-aissa-florin-pan-jazz-standard-0087",
@@ -85095,7 +85123,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-aissa-florin-pan-jazz-standard-0087.jpg",
           "lat": 46.76832,
-          "lon": 23.589928
+          "lon": 23.589928,
+          "past": true
         },
         {
           "id": "zsn-paula-seling-magia-craciunului-0170",
@@ -85119,7 +85148,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-paula-seling-magia-craciunului-0170.webp",
           "lat": 46.774714,
-          "lon": 23.590197
+          "lon": 23.590197,
+          "past": true
         },
         {
           "id": "zsn-boema-giacomo-puccini-0061",
@@ -89143,7 +89173,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-carmen-0068.jpg",
           "lat": 44.18072,
-          "lon": 28.634682
+          "lon": 28.634682,
+          "past": true
         },
         {
           "id": "con-mamaia-dan-badea-rau-vegan-133-5802",
@@ -89176,7 +89207,8 @@
           "scraped_at": "2026-12-05",
           "lat": 44.1767161,
           "lon": 28.6507598,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-tudor-gheorghe-iarna-2026-0010",
@@ -91172,7 +91204,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-fuego-glas-de-colinda-craiova-0052.webp",
           "lat": 44.319167,
-          "lon": 23.799107
+          "lon": 23.799107,
+          "past": true
         },
         {
           "id": "zsn-ring-christmas-bells-manuela-e-0013",
@@ -95293,7 +95326,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-adam-s-nest-day-concert-0004.jpg",
           "lat": 47.169011,
-          "lon": 27.574052
+          "lon": 27.574052,
+          "past": true
         },
         {
           "id": "zsn-blue-christmas-concert-3-tenor-0053",
@@ -95318,7 +95352,8 @@
           "image": "events-images/zsn-blue-christmas-concert-3-tenor-0053.jpg",
           "lat": 47.1617806,
           "lon": 27.6066595,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "zsn-di-nceput-p-n-n-sf-r-it-concer-0050",
@@ -97288,7 +97323,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-oradea-concert-de-muzica-folk--0025.jpg",
           "lat": 47.057452,
-          "lon": 21.933116
+          "lon": 21.933116,
+          "past": true
         },
         {
           "id": "zsn-concert-de-colinde-paula-hrisc-0066",
@@ -99987,7 +100023,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-caritabil-colinde-pent-0204.jpg",
           "lat": 47.80167,
-          "lon": 22.857593
+          "lon": 22.857593,
+          "past": true
         },
         {
           "id": "zsn-moro-enii-v-colind-0016",
@@ -100012,7 +100049,8 @@
           "image": "events-images/zsn-moro-enii-v-colind-0016.jpg",
           "lat": 47.7889756,
           "lon": 22.8717002,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "zsn-concert-simfonic-sp-rg-torul-d-0005",
@@ -100974,7 +101012,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-de-colinde-vechi-mbucu-0046.jpg",
           "lat": 46.225646,
-          "lon": 24.577982
+          "lon": 24.577982,
+          "past": true
         },
         {
           "id": "zsn-daruri-muzicale-2026-concert-d-0016",
@@ -100999,6 +101038,54 @@
           "image": "events-images/zsn-daruri-muzicale-2026-concert-d-0016.jpg",
           "lat": 45.787441,
           "lon": 24.143259
+        },
+        {
+          "id": "zsn-concert-de-cr-ciun-2026-jacopo-0001",
+          "title": "Concert de Crăciun 2026: Jacopo Rivani și Iulia Isaev @ Filarmonica de Stat Sibiu",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-17",
+          "time": "19:00",
+          "venue": "Filarmonica de Stat Sibiu",
+          "address": "Strada Cetății 3-5, Sibiu",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/concert-de-craciun-filarmonica/",
+          "description": "",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Filarmonica+de+Stat+Sibiu+Sibiu",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-concert-de-cr-ciun-2026-jacopo-0001.jpg",
+          "lat": 46.225646,
+          "lon": 24.577982
+        },
+        {
+          "id": "zsn-concert-de-cr-ciun-2026-johann-0003",
+          "title": "Concert de Crăciun 2026 – Johann Strauss Ensemble @ Centrul Cultural „Ion Besoiu”",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-18",
+          "time": "19:00",
+          "venue": "Centrul Cultural &#8222;Ion Besoiu&#8221; Sibiu",
+          "address": "Str. Emil Cioran Nr.1A, Sibiu",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/concert-johann-strauss-ensemble/",
+          "description": "Concert de Crăciun 2026 - Johann Strauss Ensemble @ Centrul Cultural „Ion Besoiu”",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Centrul+Cultural+&#8222;Ion+Besoiu&#8221;+Sibiu+Sibiu",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-concert-de-cr-ciun-2026-johann-0003.jpg",
+          "lat": 45.790653,
+          "lon": 24.147949
         },
         {
           "id": "zsn-concertele-de-anul-nou-2026-20-0002",
@@ -102101,7 +102188,8 @@
           "image": "events-images/zsn-alternosfera-drumuri-cu-cruci--0069.jpg",
           "lat": 47.6393876,
           "lon": 26.2424061,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "zsn-suceava-recital-royal-cvartet-0017",
@@ -107345,7 +107433,8 @@
           "image": "events-images/zsn-blight-la-under-festival-0036.jpg",
           "lat": 45.7452284,
           "lon": 21.2127989,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "zsn-h-nsel-i-gretel-de-engelbert-h-0008",
@@ -110717,7 +110806,8 @@
           "map_url": "https://maps.google.com/?q=Little+Ones+KIDS-PLAY-CAFE+Voluntari",
           "organizer": "stiudelasorina.ro",
           "lat": 44.4268,
-          "lon": 26.1025
+          "lon": 26.1025,
+          "past": true
         },
         {
           "id": "sorina-0332",
@@ -110746,7 +110836,8 @@
           "map_url": "https://maps.google.com/?q=Arena+Sportivă+Tudor+Vladimirescu+București",
           "organizer": "stiudelasorina.ro",
           "lat": 44.4268,
-          "lon": 26.1025
+          "lon": 26.1025,
+          "past": true
         },
         {
           "id": "sorina-0353",
@@ -110946,7 +111037,7 @@
       ]
     }
   ],
-  "last_geocoded": "2026-12-12",
-  "last_recategorized": "2026-12-12",
-  "last_images_sync": "2026-12-12"
+  "last_geocoded": "2026-12-13",
+  "last_recategorized": "2026-12-13",
+  "last_images_sync": "2026-12-13"
 }
