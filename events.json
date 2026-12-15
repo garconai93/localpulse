@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13",
-  "last_scraped": "2026-12-13",
+  "generated_at": "2026-12-15",
+  "last_scraped": "2026-12-15",
   "cities": [
     {
       "slug": "alba-iulia",
@@ -8074,7 +8074,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-primii-pa-i-n-arta-pianului-0026.jpg",
           "lat": 45.647543,
-          "lon": 25.60426
+          "lon": 25.60426,
+          "past": true
         },
         {
           "id": "zsn-bucuria-craciunului-tronos-bra-0193",
@@ -8099,7 +8100,8 @@
           "image": "events-images/zsn-bucuria-craciunului-tronos-bra-0193.jpg",
           "lat": 45.6427,
           "lon": 25.5887,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "zsn-clasic-cr-ciun-recital-de-vioa-0024",
@@ -68567,7 +68569,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-piatra-neamt-concert-de-colind-0023.png",
           "lat": 46.931046,
-          "lon": 26.371836
+          "lon": 26.371836,
+          "past": true
         },
         {
           "id": "zsn-botosani-christmas-classic-0024",
@@ -68592,7 +68595,8 @@
           "image": "events-images/zsn-botosani-christmas-classic-0024.webp",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-best-of-vienna-14-dec-2026-0014",
@@ -68616,7 +68620,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-best-of-vienna-14-dec-2026-0014.jpg",
           "lat": 47.145839,
-          "lon": 27.593917
+          "lon": 27.593917,
+          "past": true
         },
         {
           "id": "zsn-c-l-ra-i-cr-ciun-de-poveste-0027",
@@ -68641,7 +68646,8 @@
           "image": "events-images/zsn-c-l-ra-i-cr-ciun-de-poveste-0027.webp",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "zsn-zbor-sonor-survolaj-mihnea-de--0098",
@@ -68665,7 +68671,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-zbor-sonor-survolaj-mihnea-de--0098.jpg",
           "lat": 44.437414,
-          "lon": 26.059285
+          "lon": 26.059285,
+          "past": true
         },
         {
           "id": "zsn-a-jazz-prelude-to-christmas-0030",
@@ -68689,7 +68696,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-a-jazz-prelude-to-christmas-0030.jpg",
           "lat": 44.42797,
-          "lon": 26.0719
+          "lon": 26.0719,
+          "past": true
         },
         {
           "id": "zsn-boto-ani-pe-la-casele-rom-nilo-0135",
@@ -68714,7 +68722,8 @@
           "image": "events-images/zsn-boto-ani-pe-la-casele-rom-nilo-0135.webp",
           "lat": 44.3950829,
           "lon": 26.0430456,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "zsn-damian-dr-ghici-darul-cr-ciunu-0013",
@@ -68738,7 +68747,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-damian-dr-ghici-darul-cr-ciunu-0013.jpg",
           "lat": 44.434504,
-          "lon": 26.083654
+          "lon": 26.083654,
+          "past": true
         },
         {
           "id": "zsn-bucurie-cu-o-juc-rie-0014",
@@ -68762,7 +68772,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-bucurie-cu-o-juc-rie-0014.jpg",
           "lat": 44.476513,
-          "lon": 26.076153
+          "lon": 26.076153,
+          "past": true
         },
         {
           "id": "zsn-ansamblul-etnofolcloric-pl-ie--0016",
@@ -68786,7 +68797,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-ansamblul-etnofolcloric-pl-ie--0016.webp",
           "lat": 44.437863,
-          "lon": 26.094895
+          "lon": 26.094895,
+          "past": true
         },
         {
           "id": "zsn-concert-de-cr-ciun-sus-inut-de-0032",
@@ -73814,6 +73826,30 @@
           "lon": 26.08565
         },
         {
+          "id": "zsn-muzica-pe-n-elesul-tuturor-0005",
+          "title": "Muzica pe Înțelesul Tuturor",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-01-16",
+          "time": "11:00",
+          "venue": "Ateneul Român",
+          "address": "Strada Benjamin Franklin Nr. 1-3, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/muzica-pe-intelesul-tuturor-2/",
+          "description": "Triumful barocului - concertul",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Ateneul+Român+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-muzica-pe-n-elesul-tuturor-0005.jpg",
+          "lat": 44.441199,
+          "lon": 26.097882
+        },
+        {
           "id": "sorina-0765",
           "title": "Apolodor – Un pinguin călător",
           "category": "teatru",
@@ -74189,6 +74225,30 @@
           "lat": 44.4297201,
           "lon": 26.102347,
           "geocode_quality": "cache"
+        },
+        {
+          "id": "zsn-clasic-e-fantastic-prin-rom-ni-0002",
+          "title": "Clasic e Fantastic. Prin România în pași de dans",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-01-23",
+          "time": "11:00",
+          "venue": "Ateneul Român",
+          "address": "Strada Benjamin Franklin Nr. 1-3, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/clasic-e-fantastic-prin-romania-in-pasi-de-dans/",
+          "description": "Școala de dans Năframa Instructori coregrafi Roxana și Cristi Rusănescu Daniel Predușel caval, fluier, ocarină Gheorghiță Rizea nai Florin Mihalache țambal Matei Vasilescu cobză Tiberius Predușel contrabas Sorina Enea voce Sorin Romanescu chitara Prezintă Irina Sârbu",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Ateneul+Român+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-clasic-e-fantastic-prin-rom-ni-0002.jpg",
+          "lat": 44.441199,
+          "lon": 26.097882
         },
         {
           "id": "zsn-concert-aby-stage-bar-r-mnicu--0013",
@@ -85173,7 +85233,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-boema-giacomo-puccini-0061.jpg",
           "lat": 46.769175,
-          "lon": 23.598764
+          "lon": 23.598764,
+          "past": true
         },
         {
           "id": "zsn-regal-vienez-concert-extraordi-0031",
@@ -89233,7 +89294,8 @@
           "image": "events-images/zsn-tudor-gheorghe-iarna-2026-0010.png",
           "lat": 44.1767161,
           "lon": 28.6507598,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-tudor-gheorghe-iarna-2026-0224",
@@ -89258,7 +89320,8 @@
           "image": "events-images/zsn-tudor-gheorghe-iarna-2026-0224.png",
           "lat": 44.1767161,
           "lon": 28.6507598,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "con-constanta-tudor-gheorghe-iarna-1343",
@@ -89291,7 +89354,8 @@
           "scraped_at": "2026-11-25",
           "lat": 44.1767161,
           "lon": 28.6507598,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "con-constanta-canta-pe-inserat-un--2714",
@@ -89519,6 +89583,39 @@
           "lat": 44.2031585,
           "lon": 28.6206011,
           "geocode_quality": "nominatim"
+        },
+        {
+          "id": "con-constanta-my-queen-rock-the-ch-3882",
+          "title": "PROMOVAT Constanta: My Queen - Rock the Christmas Jo, 24 dec Rock Halle · Constanța",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-24",
+          "time": "20:00",
+          "venue": "loc în Constanța",
+          "address": "loc în Constanța",
+          "price": "paid",
+          "price_value": 60,
+          "source": "iabilet",
+          "url": "https://m.iabilet.ro/bilete-constanta-my-queen-rock-the-christmas-133887/?ica_source=TownPagePromoted&ica_medium=mobile&ica_campaign=constanta&ica_term=",
+          "image": "",
+          "description": "PROMOVAT Constanta: My Queen - Rock the Christmas Jo, 24 dec Rock Halle · Constanța — eveniment la locație necunoscută din Constanța.",
+          "highlights": [
+            "dată: 2026-12-24",
+            "ora: 20:00",
+            "categorie: concert"
+          ],
+          "duration": "1h 30min",
+          "age": "All ages",
+          "tags": [
+            "concert",
+            "constanta"
+          ],
+          "map_url": "https://maps.google.com/?q=Constanța",
+          "organizer": "iabilet.ro",
+          "scraped_at": "2026-12-15",
+          "lat": 44.1767161,
+          "lon": 28.6507598,
+          "geocode_quality": "city_fallback"
         },
         {
           "id": "zsn-nuan-e-lansare-de-album-consta-0042",
@@ -95377,7 +95474,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-di-nceput-p-n-n-sf-r-it-concer-0050.jpg",
           "lat": 47.170082,
-          "lon": 27.575842
+          "lon": 27.575842,
+          "past": true
         },
         {
           "id": "zsn-paula-seling-magia-craciunului-0052",
@@ -107458,7 +107556,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-h-nsel-i-gretel-de-engelbert-h-0008.jpg",
           "lat": 45.756034,
-          "lon": 21.225779
+          "lon": 21.225779,
+          "past": true
         },
         {
           "id": "zsn-regal-vienez-concert-extraordi-0024",
@@ -107482,7 +107581,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-regal-vienez-concert-extraordi-0024.jpg",
           "lat": 45.756034,
-          "lon": 21.225779
+          "lon": 21.225779,
+          "past": true
         },
         {
           "id": "zsn-the-blessed-voices-trei-sopran-0057",
@@ -110866,7 +110966,8 @@
           "map_url": "https://maps.google.com/?q=Arena+Sportivă+Tudor+Vladimirescu+București",
           "organizer": "stiudelasorina.ro",
           "lat": 44.4268,
-          "lon": 26.1025
+          "lon": 26.1025,
+          "past": true
         },
         {
           "id": "sorina-0375",
@@ -110983,6 +111084,93 @@
           "lon": 26.1025
         },
         {
+          "id": "sorina-0133",
+          "title": "Sărbătoarea Crăciunului – Târg de Crăciun Voluntari",
+          "category": "sport",
+          "vibe": "casual",
+          "date": "2026-12-18",
+          "time": "17:00",
+          "venue": "Arena Sportivă Tudor Vladimirescu",
+          "address": "Strada Tudor Vladimirescu 35, 077190 Voluntari, București",
+          "price": "free",
+          "price_value": 0,
+          "source": "stiudelasorina",
+          "url": "https://stiudelasorina.ro/event/sarbatoarea-craciunului-targ-de-craciun-voluntari/",
+          "description": "Orașul Voluntari intră în Magia Sărbătorilor. Se deschide Târgul de Crăciun! Vă invit, în perioada 11–28 decembrie 2026, la prima ediție a evenimentului „Sărbătoarea Crăciunului – Târg de Crăciun, Voluntari”, un eveniment pe care l-am pregătit cu mult drag pentru întreaga comunitate. Vineri, 11 Decembrie, dăm startul surprizelor pregătite pentru cei mici, dar și pentru adulți, cu îndrăgita Gașca Zurli, care va aduce zâmbete și veselie celor mici, începând cu ora 18:30! Nu-i uităm pe artiștii ...",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [
+            "activitate-in-aer-liber",
+            "atelier",
+            "spectacol",
+            "targ"
+          ],
+          "image": "https://stiudelasorina.ro/wp-content/uploads/2026/12/936169794_1172958068543688_7737747400371448917_n.jpeg",
+          "map_url": "https://maps.google.com/?q=Arena+Sportivă+Tudor+Vladimirescu+București",
+          "organizer": "stiudelasorina.ro",
+          "lat": 44.4268,
+          "lon": 26.1025
+        },
+        {
+          "id": "sorina-0234",
+          "title": "Sărbătoarea Crăciunului – Târg de Crăciun Voluntari",
+          "category": "sport",
+          "vibe": "casual",
+          "date": "2026-12-19",
+          "time": "17:00",
+          "venue": "Arena Sportivă Tudor Vladimirescu",
+          "address": "Strada Tudor Vladimirescu 35, 077190 Voluntari, București",
+          "price": "free",
+          "price_value": 0,
+          "source": "stiudelasorina",
+          "url": "https://stiudelasorina.ro/event/sarbatoarea-craciunului-targ-de-craciun-voluntari-2/",
+          "description": "Orașul Voluntari intră în Magia Sărbătorilor. Se deschide Târgul de Crăciun! Vă invit, în perioada 11–28 decembrie 2026, la prima ediție a evenimentului „Sărbătoarea Crăciunului – Târg de Crăciun, Voluntari”, un eveniment pe care l-am pregătit cu mult drag pentru întreaga comunitate. Vineri, 11 Decembrie, dăm startul surprizelor pregătite pentru cei mici, dar și pentru adulți, cu îndrăgita Gașca Zurli, care va aduce zâmbete și veselie celor mici, începând cu ora 18:30! Nu-i uităm pe artiștii ...",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [
+            "activitate-in-aer-liber",
+            "atelier",
+            "spectacol",
+            "targ"
+          ],
+          "image": "https://stiudelasorina.ro/wp-content/uploads/2026/12/936169794_1172958068543688_7737747400371448917_n.jpeg",
+          "map_url": "https://maps.google.com/?q=Arena+Sportivă+Tudor+Vladimirescu+București",
+          "organizer": "stiudelasorina.ro",
+          "lat": 44.4268,
+          "lon": 26.1025
+        },
+        {
+          "id": "sorina-0318",
+          "title": "Sărbătoarea Crăciunului – Târg de Crăciun Voluntari",
+          "category": "sport",
+          "vibe": "casual",
+          "date": "2026-12-20",
+          "time": "17:00",
+          "venue": "Arena Sportivă Tudor Vladimirescu",
+          "address": "Strada Tudor Vladimirescu 35, 077190 Voluntari, București",
+          "price": "free",
+          "price_value": 0,
+          "source": "stiudelasorina",
+          "url": "https://stiudelasorina.ro/event/sarbatoarea-craciunului-targ-de-craciun-voluntari-3/",
+          "description": "Orașul Voluntari intră în Magia Sărbătorilor. Se deschide Târgul de Crăciun! Vă invit, în perioada 11–28 decembrie 2026, la prima ediție a evenimentului „Sărbătoarea Crăciunului – Târg de Crăciun, Voluntari”, un eveniment pe care l-am pregătit cu mult drag pentru întreaga comunitate. Vineri, 11 Decembrie, dăm startul surprizelor pregătite pentru cei mici, dar și pentru adulți, cu îndrăgita Gașca Zurli, care va aduce zâmbete și veselie celor mici, începând cu ora 18:30! Nu-i uităm pe artiștii ...",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [
+            "activitate-in-aer-liber",
+            "atelier",
+            "spectacol",
+            "targ"
+          ],
+          "image": "https://stiudelasorina.ro/wp-content/uploads/2026/12/936169794_1172958068543688_7737747400371448917_n.jpeg",
+          "map_url": "https://maps.google.com/?q=Arena+Sportivă+Tudor+Vladimirescu+București",
+          "organizer": "stiudelasorina.ro",
+          "lat": 44.4268,
+          "lon": 26.1025
+        },
+        {
           "id": "sorina-0551",
           "title": "Întâlnire cu Moș Crăciun",
           "category": "family",
@@ -111033,11 +111221,38 @@
           "organizer": "stiudelasorina.ro",
           "lat": 44.4268,
           "lon": 26.1025
+        },
+        {
+          "id": "sorina-0351",
+          "title": "Santa Claus is coming to Azari",
+          "category": "atelier",
+          "vibe": "intim",
+          "date": "2026-12-22",
+          "time": "17:30",
+          "venue": "Azari Play Pipera",
+          "address": "Bulevardul Pipera 166-168, 077190 Voluntari, București",
+          "price": "paid",
+          "price_value": 150,
+          "source": "stiudelasorina",
+          "url": "https://stiudelasorina.ro/event/santa-claus-is-coming-to-azari/",
+          "description": "Christmas Magic at Azari Santa Claus is coming to Azari! Join us on Tuesday, December 22nd, at 17:30 for a magical Christmas celebration with Santa, Rudolph and his festive little helpers. Choose your Christmas experience: Santa Experience | 150 lei/child • Meet & greet with Santa • A special gift from Santa Santa & Christmas Workshop | 250 lei/child • Meet & greet with Santa • A special gift from Santa • Christmas workshop Reservations are required and places are limited. Please note that ti...",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [
+            "atelier",
+            "play-session"
+          ],
+          "image": "https://stiudelasorina.ro/wp-content/uploads/2026/12/938918137_2672846609828239_8565172554262393441_n.jpeg",
+          "map_url": "https://maps.google.com/?q=Azari+Play+Pipera+București",
+          "organizer": "stiudelasorina.ro",
+          "lat": 44.4268,
+          "lon": 26.1025
         }
       ]
     }
   ],
-  "last_geocoded": "2026-12-13",
-  "last_recategorized": "2026-12-13",
-  "last_images_sync": "2026-12-13"
+  "last_geocoded": "2026-12-15",
+  "last_recategorized": "2026-12-15",
+  "last_images_sync": "2026-12-15"
 }
