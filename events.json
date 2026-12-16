@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15",
-  "last_scraped": "2026-12-15",
+  "generated_at": "2026-12-16",
+  "last_scraped": "2026-12-16",
   "cities": [
     {
       "slug": "alba-iulia",
@@ -738,7 +738,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-de-colinde-paula-hrisc-0013.jpg",
           "lat": 46.93699,
-          "lon": 28.775339
+          "lon": 28.775339,
+          "past": true
         },
         {
           "id": "zsn-la-dolce-vita-christmas-specia-0005",
@@ -8125,7 +8126,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-clasic-cr-ciun-recital-de-vioa-0024.jpg",
           "lat": 45.647543,
-          "lon": 25.60426
+          "lon": 25.60426,
+          "past": true
         },
         {
           "id": "zsn-colinde-n-dar-eveniment-carita-0023",
@@ -68822,7 +68824,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-de-cr-ciun-sus-inut-de-0032.jpg",
           "lat": 44.449643,
-          "lon": 26.090014
+          "lon": 26.090014,
+          "past": true
         },
         {
           "id": "zsn-targu-mures-regal-vienez-conce-0020",
@@ -68846,7 +68849,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-targu-mures-regal-vienez-conce-0020.jpg",
           "lat": 46.543383,
-          "lon": 24.557949
+          "lon": 24.557949,
+          "past": true
         },
         {
           "id": "zsn-thurz-zolt-n-kar-csonyv-r-pian-0010",
@@ -68871,7 +68875,8 @@
           "image": "events-images/zsn-thurz-zolt-n-kar-csonyv-r-pian-0010.jpg",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-boto-ani-ansamblul-etnofolclor-0030",
@@ -68896,7 +68901,8 @@
           "image": "events-images/zsn-boto-ani-ansamblul-etnofolclor-0030.webp",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "zsn-christmas-concert-rukulele-0005",
@@ -68921,7 +68927,8 @@
           "image": "events-images/zsn-christmas-concert-rukulele-0005.jpg",
           "lat": 44.43182,
           "lon": 26.1023567,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "zsn-connect-r-n-concert-la-ber-ria-0006",
@@ -68945,7 +68952,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-connect-r-n-concert-la-ber-ria-0006.jpg",
           "lat": 44.476513,
-          "lon": 26.076153
+          "lon": 26.076153,
+          "past": true
         },
         {
           "id": "zsn-maria-coman-acas-de-s-rb-tori-0007",
@@ -68969,7 +68977,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-maria-coman-acas-de-s-rb-tori-0007.png",
           "lat": 46.564021,
-          "lon": 26.83882
+          "lon": 26.83882,
+          "past": true
         },
         {
           "id": "zsn-corala-barbateasca-armonia-plo-0008",
@@ -68993,7 +69002,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-corala-barbateasca-armonia-plo-0008.webp",
           "lat": 44.942309,
-          "lon": 26.018743
+          "lon": 26.018743,
+          "past": true
         },
         {
           "id": "zsn-johann-strauss-ensemble-russel-0010",
@@ -69017,7 +69027,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-johann-strauss-ensemble-russel-0010.png",
           "lat": 45.450706,
-          "lon": 28.054352
+          "lon": 28.054352,
+          "past": true
         },
         {
           "id": "zsn-raoul-de-dragul-tau-constanta-0140",
@@ -69042,7 +69053,8 @@
           "image": "events-images/zsn-raoul-de-dragul-tau-constanta-0140.webp",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-doomnezeu-she-dronisie-r-s-rit-0071",
@@ -69066,7 +69078,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-doomnezeu-she-dronisie-r-s-rit-0071.jpg",
           "lat": 44.437414,
-          "lon": 26.059285
+          "lon": 26.059285,
+          "past": true
         },
         {
           "id": "zsn-andrei-b-lan-costas-ivanov-the-0091",
@@ -69090,7 +69103,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-andrei-b-lan-costas-ivanov-the-0091.jpg",
           "lat": 44.683562,
-          "lon": 25.774443
+          "lon": 25.774443,
+          "past": true
         },
         {
           "id": "zsn-pitesti-craciun-de-poveste-0009",
@@ -69114,7 +69128,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-pitesti-craciun-de-poveste-0009.jpg",
           "lat": 44.856102,
-          "lon": 24.877123
+          "lon": 24.877123,
+          "past": true
         },
         {
           "id": "zsn-targu-mures-regal-vienez-conce-0011",
@@ -69138,7 +69153,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-targu-mures-regal-vienez-conce-0011.jpg",
           "lat": 46.543383,
-          "lon": 24.557949
+          "lon": 24.557949,
+          "past": true
         },
         {
           "id": "zsn-concert-de-colinde-corala-armo-0027",
@@ -95499,7 +95515,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-paula-seling-magia-craciunului-0052.webp",
           "lat": 47.166263,
-          "lon": 27.579664
+          "lon": 27.579664,
+          "past": true
         },
         {
           "id": "zsn-c-nt-colinde-cu-noi-i-vechi-0095",
@@ -95523,7 +95540,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-c-nt-colinde-cu-noi-i-vechi-0095.jpg",
           "lat": 47.156944,
-          "lon": 27.590278
+          "lon": 27.590278,
+          "past": true
         },
         {
           "id": "zsn-paula-seling-magia-craciunului-0018",
@@ -95547,7 +95565,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-paula-seling-magia-craciunului-0018.webp",
           "lat": 47.166263,
-          "lon": 27.579664
+          "lon": 27.579664,
+          "past": true
         },
         {
           "id": "zsn-ansamblul-etnofolcloric-pl-ie--0151",
@@ -99217,6 +99236,33 @@
           "lat": 44.4268,
           "lon": 26.1025,
           "past": true
+        },
+        {
+          "id": "sorina-0204",
+          "title": "Jingle & Joy | Petrecerea spiridușilor",
+          "category": "atelier",
+          "vibe": "intim",
+          "date": "2026-12-19",
+          "time": "16:00",
+          "venue": "Bloom&Joy",
+          "address": "Strada Argeș 35, 075100 Otopeni, București",
+          "price": "paid",
+          "price_value": 200,
+          "source": "stiudelasorina",
+          "url": "https://stiudelasorina.ro/event/jingle-joy-petrecerea-spiridusilor/",
+          "description": "🎄 **Jingle & Joy | Petrecerea spiridușilor** Un spiriduș al Moșului și-a mutat atelierul la Bloom & Joy! 🧝 În prima oră facem slime de Crăciun și decorăm biscuiți. Fiecare copil pleacă acasă cu ce a creat. Apoi urmează 90 de minute de joculețe, muzică și face painting! 🎨 🍪 Pentru copii, turtă dulce și ciocolată caldă. ☕ Părinții intră gratuit și au apă, cafea și răcoritoare incluse. 📅 **19 decembrie, ora 16:00** 📍 **Bloom & Joy, Otopeni** 🎟️ **4+ ani | 200 lei/copil | 25% reducere pentru al d...",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [
+            "atelier",
+            "play-session"
+          ],
+          "image": "https://stiudelasorina.ro/wp-content/uploads/2026/12/Screenshot-2026-12-15-055150.png",
+          "map_url": "https://maps.google.com/?q=Bloom&Joy+București",
+          "organizer": "stiudelasorina.ro",
+          "lat": 44.4268,
+          "lon": 26.1025
         }
       ]
     },
@@ -102312,7 +102358,8 @@
           "image": "events-images/zsn-suceava-recital-royal-cvartet-0017.jpg",
           "lat": 47.647001,
           "lon": 26.2522599,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "zsn-suceava-recital-8222-royal-cva-0122",
@@ -102337,7 +102384,8 @@
           "image": "events-images/zsn-suceava-recital-8222-royal-cva-0122.jpg",
           "lat": 47.647001,
           "lon": 26.2522599,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "zsn-doomnezeu-p-neuma-art-rock-caf-0003",
@@ -107606,7 +107654,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-the-blessed-voices-trei-sopran-0057.jpg",
           "lat": 45.756034,
-          "lon": 21.225779
+          "lon": 21.225779,
+          "past": true
         },
         {
           "id": "zsn-concert-de-colinde-duo-colompa-0035",
@@ -107630,7 +107679,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-de-colinde-duo-colompa-0035.webp",
           "lat": 45.751158,
-          "lon": 21.22557
+          "lon": 21.22557,
+          "past": true
         },
         {
           "id": "zsn-live-la-timi-oara-0006",
@@ -110996,7 +111046,8 @@
           "map_url": "https://maps.google.com/?q=Arena+Sportivă+Tudor+Vladimirescu+București",
           "organizer": "stiudelasorina.ro",
           "lat": 44.4268,
-          "lon": 26.1025
+          "lon": 26.1025,
+          "past": true
         },
         {
           "id": "sorina-0392",
@@ -111252,7 +111303,7 @@
       ]
     }
   ],
-  "last_geocoded": "2026-12-15",
-  "last_recategorized": "2026-12-15",
-  "last_images_sync": "2026-12-15"
+  "last_geocoded": "2026-12-16",
+  "last_recategorized": "2026-12-16",
+  "last_images_sync": "2026-12-16"
 }
