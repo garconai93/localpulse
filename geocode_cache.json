@@ -1570,5 +1570,10 @@
     47.0549163,
     21.9285231,
     "city_fallback"
+  ],
+  "Cărturești Carusel::bucuresti": [
+    44.4318945,
+    26.1015779,
+    "nominatim"
   ]
 }

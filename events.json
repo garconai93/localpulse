@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17",
-  "last_scraped": "2026-12-17",
+  "generated_at": "2026-12-18",
+  "last_scraped": "2026-12-18",
   "cities": [
     {
       "slug": "alba-iulia",
@@ -763,7 +763,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-la-dolce-vita-christmas-specia-0005.jpg",
           "lat": 45.445325,
-          "lon": 23.412081
+          "lon": 23.412081,
+          "past": true
         },
         {
           "id": "zsn-craciun-de-poveste-alba-iulia-0071",
@@ -2150,7 +2151,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-colind-m-colind-m-iarna-joi-17-0001.jpg",
           "lat": 46.166667,
-          "lon": 21.316667
+          "lon": 21.316667,
+          "past": true
         },
         {
           "id": "zsn-concert-cargo-club-flex-0037",
@@ -3640,7 +3642,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-maria-coman-acas-de-s-rb-tori-0068.png",
           "lat": 47.643518,
-          "lon": 23.527365
+          "lon": 23.527365,
+          "past": true
         },
         {
           "id": "zsn-mo-cr-ciun-e-rocker-dirty-shir-0003",
@@ -8253,7 +8256,8 @@
           "image": "events-images/zsn-concert-direc-ia-5-100-direc-i-0028.webp",
           "lat": 45.6427,
           "lon": 25.5887,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "zsn-concert-sarmalele-reci-0104",
@@ -8278,7 +8282,8 @@
           "image": "events-images/zsn-concert-sarmalele-reci-0104.jpg",
           "lat": 45.6525105,
           "lon": 25.6105654,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-live-rockstadt-bra-ov-0018",
@@ -69542,7 +69547,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-acasa-de-sarbatori-sala-proart-0002.png",
           "lat": 45.253074,
-          "lon": 27.945815
+          "lon": 27.945815,
+          "past": true
         },
         {
           "id": "zsn-akcent-concert-aniversar-n-am--0038",
@@ -69566,7 +69572,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-akcent-concert-aniversar-n-am--0038.webp",
           "lat": 44.437863,
-          "lon": 26.094895
+          "lon": 26.094895,
+          "past": true
         },
         {
           "id": "zsn-concert-17-12-2026-0024",
@@ -69590,7 +69597,8 @@
           "organizer": "zilesinopti.ro",
           "image": "",
           "lat": 46.556086,
-          "lon": 26.885465
+          "lon": 26.885465,
+          "past": true
         },
         {
           "id": "sorina-0602",
@@ -69617,7 +69625,8 @@
           "organizer": "stiudelasorina.ro",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "zsn-concert-de-cr-ciun-palatul-de--0019",
@@ -69641,7 +69650,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-de-cr-ciun-palatul-de--0019.jpg",
           "lat": 44.94,
-          "lon": 26.03
+          "lon": 26.03,
+          "past": true
         },
         {
           "id": "zsn-concert-simfonic-0028",
@@ -69665,7 +69675,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-simfonic-0028.jpg",
           "lat": 44.441199,
-          "lon": 26.097882
+          "lon": 26.097882,
+          "past": true
         },
         {
           "id": "zsn-seara-speciala-cu-mircea-banic-0011",
@@ -69689,7 +69700,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-seara-speciala-cu-mircea-banic-0011.jpg",
           "lat": 44.677023,
-          "lon": 25.774439
+          "lon": 25.774439,
+          "past": true
         },
         {
           "id": "zsn-johann-strauss-ensemble-russel-0016",
@@ -69713,7 +69725,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-johann-strauss-ensemble-russel-0016.png",
           "lat": 46.9244,
-          "lon": 26.9235
+          "lon": 26.9235,
+          "past": true
         },
         {
           "id": "zsn-fara-zahar-in-umbra-lui-mos-ge-0068",
@@ -69737,7 +69750,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-fara-zahar-in-umbra-lui-mos-ge-0068.jpg",
           "lat": 44.437414,
-          "lon": 26.059285
+          "lon": 26.059285,
+          "past": true
         },
         {
           "id": "zsn-pite-ti-tudor-gheorghe-iarna-2-0067",
@@ -69761,7 +69775,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-pite-ti-tudor-gheorghe-iarna-2-0067.png",
           "lat": 44.856102,
-          "lon": 24.877123
+          "lon": 24.877123,
+          "past": true
         },
         {
           "id": "zsn-noaptea-de-a-fi-om-0099",
@@ -69785,7 +69800,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-noaptea-de-a-fi-om-0099.png",
           "lat": 45.699202,
-          "lon": 27.185797
+          "lon": 27.185797,
+          "past": true
         },
         {
           "id": "zsn-mih-ly-csaba-sz-l-estje-0113",
@@ -69810,7 +69826,8 @@
           "image": "events-images/zsn-mih-ly-csaba-sz-l-estje-0113.jpg",
           "lat": 44.3963717,
           "lon": 26.0566797,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "zsn-macaz-muzic-f-r-instruc-iuni-0031",
@@ -69834,7 +69851,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-macaz-muzic-f-r-instruc-iuni-0031.jpg",
           "lat": 44.44165,
-          "lon": 26.109424
+          "lon": 26.109424,
+          "past": true
         },
         {
           "id": "zsn-akcent-concert-aniversar-n-am--0005",
@@ -69858,7 +69876,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-akcent-concert-aniversar-n-am--0005.webp",
           "lat": 44.921651,
-          "lon": 25.998131
+          "lon": 25.998131,
+          "past": true
         },
         {
           "id": "zsn-dora-gaitanovici-arcanum-bazar-0057",
@@ -69882,7 +69901,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-dora-gaitanovici-arcanum-bazar-0057.jpg",
           "lat": 44.414925,
-          "lon": 26.092052
+          "lon": 26.092052,
+          "past": true
         },
         {
           "id": "zsn-targu-mures-nidal-colinde-de-c-0064",
@@ -69907,7 +69927,8 @@
           "image": "events-images/zsn-targu-mures-nidal-colinde-de-c-0064.webp",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-give-n-take-live-encore-club-0075",
@@ -69956,6 +69977,31 @@
           "image": "events-images/zsn-electric-mamba-give-n-take-liv-0065.jpg",
           "lat": 44.443932,
           "lon": 25.971693
+        },
+        {
+          "id": "zsn-o-ce-veste-minunat-recital-de--0041",
+          "title": "O, ce veste minunată! Recital de colinde românești și internaționale, la Palatul Suțu",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-18",
+          "time": "18:00",
+          "venue": "Muzeul Municipiului București &#8211; Palatul Șuțu",
+          "address": "Bdulevardul I.C. Brătianu Nr. 2, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/o-ce-veste-minunata-recital-de-colinde-romanesti-si-internationale-la-palatul-sutu/",
+          "description": "O, ce veste minunată! Recital de colinde românești și internaționale Vă invităm cu drag la un recital special de colinde, într-o atmosferă festivă și elegantă, la Palatul Suțu, vineri, 18 decembrie 2026, de la ora 18.00.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Muzeul+Municipiului+București+&#8211;+Palatul+Șuțu+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-o-ce-veste-minunat-recital-de--0041.jpg",
+          "lat": 44.4361414,
+          "lon": 26.102684,
+          "geocode_quality": "city_fallback"
         },
         {
           "id": "sorina-0698",
@@ -70252,6 +70298,56 @@
           "geocode_quality": "city_fallback"
         },
         {
+          "id": "zsn-joyful-christmas-concert-de-cr-0035",
+          "title": "JOYFUL CHRISTMAS – Concert de Craciun – Teatrul Național de Operetă și Musical „Ion Dacian",
+          "category": "teatru",
+          "vibe": "intim",
+          "date": "2026-12-18",
+          "time": "19:00",
+          "venue": "Teatrul Național de Operetă şi Musical Ion Dacian",
+          "address": "Bd. Octavian Goga nr. 1, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/joyful-christmas-concert-de-craciun-teatrul-national-de-opereta-si-musical-ion-dacian/",
+          "description": "„Joyful Christmas” este un spectacol magnific ce aduce bucuria sărbătorilor de iarnă pe scena Teatrului Național de Operetă și Musical „Ion Dacian”.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Teatrul+Național+de+Operetă+şi+Musical+Ion+Dacian+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-joyful-christmas-concert-de-cr-0035.webp",
+          "lat": 44.4361414,
+          "lon": 26.102684,
+          "geocode_quality": "city_fallback"
+        },
+        {
+          "id": "zsn-sold-out-om-la-lun-0037",
+          "title": "SOLD OUT ─ om la lună │ 𝗘𝗻𝗱 𝗼𝗳 𝟮𝟬𝟮𝟲 ── 𝗖𝗼𝗻𝘁𝗿𝗼𝗹, 𝟭𝟴 𝗱𝗲𝗰𝗲𝗺𝗯𝗿𝗶𝗲",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-18",
+          "time": "19:00",
+          "venue": "Control Club",
+          "address": "Strada Constantin Mille nr. 4, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/sold-out-om-la-luna/",
+          "description": "A devenit deja o tradiție să încheiem anul la noi acasă în Control. Pentru al șaselea an la rând, la final de decembrie, ne vedem la trei concerte, unul și unul, ca să fie loc pentru toate cântecele.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Control+Club+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-sold-out-om-la-lun-0037.jpg",
+          "lat": 44.4355973,
+          "lon": 26.0969873,
+          "geocode_quality": "cache"
+        },
+        {
           "id": "zsn-concert-zeppelin-von-floyd-mik-0033",
           "title": "Concert Zeppelin von Floyd – Mike Godoroja & Blue Spirit @Bucuresti",
           "category": "concert",
@@ -70325,6 +70421,31 @@
           "geocode_quality": "city_fallback"
         },
         {
+          "id": "zsn-sold-out-live-eyedrops-acustic-0034",
+          "title": "[SOLD OUT] LIVE: EYEDROPS Acustic | Seria Deconectat #481",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-18",
+          "time": "19:30",
+          "venue": "Uzina Coffee",
+          "address": "Piața Amzei nr.5, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/sold-out-live-eyedrops-acustic-seria-deconectat-481/",
+          "description": "VINERI, 18 Decembrie 19:30 UZINA COFFEE – str. Piata Amzei 5, București Artist Support: 80 lei Accesul la eveniment se face pe bază de rezervare, confirmată pe email.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Uzina+Coffee+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-sold-out-live-eyedrops-acustic-0034.jpg",
+          "lat": 44.4434999,
+          "lon": 26.0939228,
+          "geocode_quality": "nominatim"
+        },
+        {
           "id": "zsn-regal-vienez-concert-extraordi-0001",
           "title": "REGAL VIENEZ – CONCERT EXTRAORDINAR DE CRACIUN – Piatra Neamt",
           "category": "cinema",
@@ -70347,6 +70468,30 @@
           "image": "events-images/zsn-regal-vienez-concert-extraordi-0001.jpg",
           "lat": 46.931046,
           "lon": 26.371836
+        },
+        {
+          "id": "zsn-expirat-club-night-0045",
+          "title": "EXPIRAT CLUB NIGHT",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-18",
+          "time": "20:00",
+          "venue": "Expirat Halele Carol",
+          "address": "Strada Constantin Istrati nr. 1, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/expirat-club-night-2/",
+          "description": "Peste o săptămână o să te întrebe rudele la masă ce-ai mai făcut. Zi-le că ai fost la un eveniment cultural. Doi oameni au pus muzică și publicul a stat în picioare toată seara. Până aici poți să povestești liniștit și de față cu bunică-ta.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Expirat+Halele+Carol+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-expirat-club-night-0045.jpg",
+          "lat": 44.414925,
+          "lon": 26.092052
         },
         {
           "id": "zsn-jazzbook-standards-22-0052",
@@ -70398,6 +70543,56 @@
           "geocode_quality": "city_fallback"
         },
         {
+          "id": "zsn-ctrl-x-bar-ton-lauri-soini-fi--0040",
+          "title": "ctrl x BAR TON: Lauri Soini [FI] & BobCat",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-18",
+          "time": "22:00",
+          "venue": "Control Club",
+          "address": "Strada Constantin Mille nr. 4, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/ctrl-x-bar-ton-lauri-soini-fi-bobcat/",
+          "description": "ctrl and BAR TON join forces again, bringing two different but complementary approaches to the art of digging, selecting and keeping the dancefloor on its toes. On Friday night, December 18, we’ll meet you in the Front Room.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Control+Club+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-ctrl-x-bar-ton-lauri-soini-fi--0040.jpg",
+          "lat": 44.4355973,
+          "lon": 26.0969873,
+          "geocode_quality": "cache"
+        },
+        {
+          "id": "zsn-dj-nobu-jp-mayss-jo-faust-0038",
+          "title": "DJ NOBU [JP], Mayss [JO] & FAUST",
+          "category": "teatru",
+          "vibe": "intim",
+          "date": "2026-12-18",
+          "time": "23:00",
+          "venue": "Control Club",
+          "address": "Strada Constantin Mille nr. 4, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/dj-nobu-jp-mayss-jo-faust/",
+          "description": "On Friday, December 18, the Berlin Room becomes, once again, a meeting space for those who understand that the dancefloor is a place for discovery.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Control+Club+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-dj-nobu-jp-mayss-jo-faust-0038.jpg",
+          "lat": 44.4355973,
+          "lon": 26.0969873,
+          "geocode_quality": "cache"
+        },
+        {
           "id": "sorina-0589",
           "title": "Creative.Me Atelier de Artă & Mindfulness părinte–copil | 3–6 ani",
           "category": "atelier",
@@ -70423,6 +70618,30 @@
           "lat": 44.4262903,
           "lon": 26.1067714,
           "geocode_quality": "nominatim"
+        },
+        {
+          "id": "zsn-mina-bucure-ti-sonoro-kids-sp--0032",
+          "title": "MINA București | SoNoRo Kids, Spărgătorul de Nuci",
+          "category": "family",
+          "vibe": "family",
+          "date": "2026-12-19",
+          "time": "10:30",
+          "venue": "MINA &#8211; Museum of Immersive New Art",
+          "address": "George Constantinescu nr. 2 – 4, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/mina-bucuresti-sonoro-kids-spargatorul-de-nuci/",
+          "description": "19 decembrie, ora 10:30, te invităm la un concert special de pian pentru copii, susținut de pianistul de renume internațional Ioan Dragoș Dimitriu și construit în jurul universului muzical magic al Spărgătorului de Nuci.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=MINA+&#8211;+Museum+of+Immersive+New+Art+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-mina-bucure-ti-sonoro-kids-sp--0032.jpg",
+          "lat": 44.479046,
+          "lon": 26.117214
         },
         {
           "id": "sorina-0556",
@@ -70608,6 +70827,31 @@
           "geocode_quality": "cache"
         },
         {
+          "id": "zsn-concert-romanian-youth-jazz-or-0031",
+          "title": "Concert Romanian Youth Jazz Orchestra│Primiți cu colindul?",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-19",
+          "time": "17:00",
+          "venue": "Cărturești Carusel",
+          "address": "Strada Lipscani nr. 55, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/concert-romanian-youth-jazz-orchestraprimiti-cu-colindul/",
+          "description": "Romanian Youth Jazz Orchestra te așteaptă în Cărturești Carusel, sâmbătă, 19 decembrie, ora 17:00, cu un concert de colinde românești și internationale.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Cărturești+Carusel+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-concert-romanian-youth-jazz-or-0031.jpg",
+          "lat": 44.4318945,
+          "lon": 26.1015779,
+          "geocode_quality": "nominatim"
+        },
+        {
           "id": "zsn-il-natale-barocco-0053",
           "title": "IL NATALE BAROCCO",
           "category": "concert",
@@ -70704,6 +70948,30 @@
           "image": "events-images/zsn-concert-caritabil-de-colinde-d-0057.png",
           "lat": 45.271449,
           "lon": 27.970741
+        },
+        {
+          "id": "zsn-mina-bucure-ti-concert-de-cr-c-0030",
+          "title": "MINA București | Concert de Crăciun pentru copii",
+          "category": "family",
+          "vibe": "family",
+          "date": "2026-12-19",
+          "time": "18:00",
+          "venue": "MINA &#8211; Museum of Immersive New Art",
+          "address": "George Constantinescu nr. 2 – 4, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/mina-bucuresti-concert-de-craciun-pentru-copii/",
+          "description": "Un concert de Crăciun în care copiii nu trebuie să stea cuminți pe scaun. Ba chiar dimpotrivă!",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=MINA+&#8211;+Museum+of+Immersive+New+Art+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-mina-bucure-ti-concert-de-cr-c-0030.jpg",
+          "lat": 44.479046,
+          "lon": 26.117214
         },
         {
           "id": "zsn-pitesti-o-ce-veste-minunat-0078",
@@ -71022,6 +71290,54 @@
           "geocode_quality": "nominatim"
         },
         {
+          "id": "zsn-l-veing-room-26-the-history-of-0028",
+          "title": "L!VEing Room #26: The History of Jazz Violin",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-19",
+          "time": "20:00",
+          "venue": "The L!VEing Room",
+          "address": "str Ion Minulescu 9, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/lveing-room-26-the-history-of-jazz-violin/",
+          "description": "The L!VEing Room este un nou concept de muzică live care aduce scena înapoi în sufragerie și energia concertului LIVE într-un spațiu intim, cald, familiar.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=The+L!VEing+Room+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-l-veing-room-26-the-history-of-0028.jpg",
+          "lat": 44.418066,
+          "lon": 26.115052
+        },
+        {
+          "id": "zsn-al-ehtifal-project-oc-necultur-0029",
+          "title": "Al Ehtifal Project – Șoc necultural",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-19",
+          "time": "20:00",
+          "venue": "Zadar Bar",
+          "address": "Strada Mircea Vulcănescu nr. 23, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/al-ehtifal-project-soc-necultural/",
+          "description": "AL.Ehtifal Project se află într-un permanent șoc necultural. AL.Ehtifal Project este un ansamblu muzical care explorează improvizația liberă ca formă de comunicare și creație colectivă.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Zadar+Bar+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-al-ehtifal-project-oc-necultur-0029.jpg",
+          "lat": 44.683562,
+          "lon": 25.774443
+        },
+        {
           "id": "zsn-the-jam-community-0122",
           "title": "The Jam Community",
           "category": "concert",
@@ -71092,6 +71408,30 @@
           "image": "events-images/zsn-concert-funhouse-i-intrare-lib-0116.jpg",
           "lat": 44.444723,
           "lon": 26.08565
+        },
+        {
+          "id": "zsn-simion-bogdan-mihai-0027",
+          "title": "Simion Bogdan Mihai",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-19",
+          "time": "21:30",
+          "venue": "14thLANE",
+          "address": "Șoseaua Orhideelor 15d, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/simion-bogdan-mihai-3/",
+          "description": "Pe 19 decembrie închidem anul la 14th LANE exact așa cum ne place: cu o petrecere memorabilă alături de Simion Bogdan Mihai & Lăutarii de Mătase!",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=14thLANE+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-simion-bogdan-mihai-0027.png",
+          "lat": 44.445214,
+          "lon": 26.060161
         },
         {
           "id": "zsn--0010",
@@ -71585,6 +71925,30 @@
           "lon": 26.076153
         },
         {
+          "id": "zsn-robert-cozma-sorin-romanescu-t-0022",
+          "title": "Robert Cozma | Sorin Romanescu – The Art of Connection",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-20",
+          "time": "20:00",
+          "venue": "Zadar Bar",
+          "address": "Strada Mircea Vulcănescu nr. 23, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/robert-cozma-sorin-romanescu-the-art-of-connection/",
+          "description": "Două instrumente. Un dialog. Doi dintre muzicienii cvintetului Romanian Jazz Connection (alături de Alex Jaxx, Adrian Flautistu și Gabi Matei) se întâlnesc într-un duet care duce jazzul la esența lui: improvizația ca dialog.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Zadar+Bar+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-robert-cozma-sorin-romanescu-t-0022.jpg",
+          "lat": 44.683562,
+          "lon": 25.774443
+        },
+        {
           "id": "zsn-christmas-jam-session-0039",
           "title": "Christmas&Jam Session",
           "category": "teatru",
@@ -71784,6 +72148,55 @@
           "lat": 44.4361414,
           "lon": 26.102684,
           "geocode_quality": "cache"
+        },
+        {
+          "id": "zsn-inclusio-concert-imersiv-de-co-0018",
+          "title": "Inclusio – Concert imersiv de colinde",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-21",
+          "time": "19:00",
+          "venue": "ArCuB",
+          "address": "Strada Lipscani nr. 84 – 90, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/inclusio-concert-imersiv-de-colinde/",
+          "description": "Dragi prieteni, Am pornit împreună într-o frumoasă aventură muzicală, ne-am împrietenit, am repetat, am râs, am cântat și am descoperit că atunci când muzica ne aduce împreună, se întâmplă lucruri tare frumoase!",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=ArCuB+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-inclusio-concert-imersiv-de-co-0018.jpg",
+          "lat": 44.4380747,
+          "lon": 26.1034491,
+          "geocode_quality": "nominatim"
+        },
+        {
+          "id": "zsn-alma-nicole-8222-concert-de-co-0026",
+          "title": "Alma Nicole &#8222;Concert de colinde ca-n filme\"",
+          "category": "cinema",
+          "vibe": "intim",
+          "date": "2026-12-21",
+          "time": "19:00",
+          "venue": "Ceainăria Infinitea",
+          "address": "Strada Doctor Grigore Romniceanu nr. 7, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/alma-nicole-concert-de-colinde-ca-n-filme/",
+          "description": "Pe 21 decembrie trăim magia Crăciunului într-un cadru de poveste. Ceainăria Infinitea a îmbrăcat straie de sărbătoare și vă invită la un concert presărat cu cele mai frumoase colinde, interpretate de Alma Nicole (voce-chitară) și Ciprian Iacob (pian).",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Ceainăria+Infinitea+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-alma-nicole-8222-concert-de-co-0026.jpg",
+          "lat": 44.42797,
+          "lon": 26.0719
         },
         {
           "id": "zsn-a-swinging-christmas-with-arya-0119",
@@ -72154,6 +72567,54 @@
           "lon": 26.035009
         },
         {
+          "id": "zsn-improratoriul-de-cr-ciun-0025",
+          "title": "IMPRORATORIUL de Crăciun",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-22",
+          "time": "20:00",
+          "venue": "Zadar Bar",
+          "address": "Strada Mircea Vulcănescu nr. 23, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/improratoriul-de-craciun/",
+          "description": "Închidem anul în fața delegaților celebrei Guinness World Records, care vor fi prezenți în București, la Zadar Bar, pentru omologarea recordului de cât mai mulți muzicieni performeri pe metru pătrat.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Zadar+Bar+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-improratoriul-de-cr-ciun-0025.jpg",
+          "lat": 44.683562,
+          "lon": 25.774443
+        },
+        {
+          "id": "zsn-gospel-christmas-memories-seba-0017",
+          "title": "Gospel Christmas Memories – Sebastian Mihai 4tet feat. Sorin Zlat",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-22",
+          "time": "20:30",
+          "venue": "JazzBook",
+          "address": "Strada Dr. Carol Davila nr. 1, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/gospel-christmas-memories-sebastian-mihai-4tet-feat-sorin-zlat/",
+          "description": "Gospel Christmas Memoirs e un concert inspirat de colindele gospel. Desi cu un sunet diferit de colindele romanesti, versurile vibratia si trairile relatate in aceste colinde ajung sa fie universal valabile ca sunet, valori si experienta sarbatorilor.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=JazzBook+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-gospel-christmas-memories-seba-0017.jpg",
+          "lat": 44.430552,
+          "lon": 26.07492
+        },
+        {
           "id": "sorina-0666",
           "title": "Clasic e fantastic – Ceaikovski și Povestea unui Spărgător de nuci",
           "category": "teatru",
@@ -72278,6 +72739,30 @@
           "image": "events-images/zsn-fuego-piatra-neam-0066.jpg",
           "lat": 46.931046,
           "lon": 26.371836
+        },
+        {
+          "id": "zsn-dor-de-colind-m-d-lina-ioana-p-0023",
+          "title": "„DOR DE COLIND” – Mădălina Ioana Petre și Sorin Spasovici",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-23",
+          "time": "19:00",
+          "venue": "Ceainăria Infinitea",
+          "address": "Strada Doctor Grigore Romniceanu nr. 7, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/dor-de-colind-madalina-ioana-petre-si-sorin-spasovici/",
+          "description": "Un concert despre emoție, tradiție și dorul de a retrăi bucuria de a fi împreună.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Ceainăria+Infinitea+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-dor-de-colind-m-d-lina-ioana-p-0023.jpg",
+          "lat": 44.42797,
+          "lon": 26.0719
         },
         {
           "id": "zsn-concert-lupii-lui-calancea-sub-0031",
@@ -72520,6 +73005,30 @@
           "image": "events-images/zsn-domination-pantera-tribute-ban-0065.png",
           "lat": 44.437414,
           "lon": 26.059285
+        },
+        {
+          "id": "zsn-c-nta-pe-nserat-un-trec-tor-co-0021",
+          "title": "Cânta pe înserat un trecător. Concert Alexandra Știrban (soprană) & Maxim Belciug (chitară)",
+          "category": "teatru",
+          "vibe": "intim",
+          "date": "2026-12-26",
+          "time": "19:00",
+          "venue": "Teatrul Coquette București",
+          "address": "Calea Călărași nr. 94, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/canta-pe-inserat-un-trecator-concert-alexandra-stirban-soprana-maxim-belciug-chitara/",
+          "description": "Se spune că Titi Botez, unul dintre marii cântăreți ai Bucureștiului interbelic, avea un așa succes la publicul feminin, încât aparițiile lui deveniseră adevărate evenimente mondene.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Teatrul+Coquette+București+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-c-nta-pe-nserat-un-trec-tor-co-0021.jpg",
+          "lat": 44.433201,
+          "lon": 26.117924
         },
         {
           "id": "zsn-concert-antract-aby-stage-bar--0001",
@@ -73028,6 +73537,30 @@
           "lon": 26.371836
         },
         {
+          "id": "zsn-vlad-briciu-r-zvan-florescu-a--0020",
+          "title": "VLAD BRICIU • RĂZVAN FLORESCU // A Tribute to Chick Corea & Gary Burton",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-29",
+          "time": "19:00",
+          "venue": "Green Hours Jazz Cafe",
+          "address": "Calea Victoriei nr. 120, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/vlad-briciu-razvan-florescu-a-tribute-to-chick-corea-gary-burton/",
+          "description": "[RO] După ce au împărțit scena legendarului club Ronnie Scott’s din Londra, Răzvan Florescu (vibrafon) și Vlad Briciu (pian) revin în formulă de duo pentru un concert intim, la granița dintre jazz contemporan și muzică de cameră.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Green+Hours+Jazz+Cafe+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-vlad-briciu-r-zvan-florescu-a--0020.jpg",
+          "lat": 44.442886,
+          "lon": 26.09343
+        },
+        {
           "id": "zsn-robin-and-the-backstabbers-0054",
           "title": "Robin and the Backstabbers",
           "category": "concert",
@@ -73179,6 +73712,30 @@
           "image": "events-images/zsn-regal-vienez-concert-extraordi-0137.jpg",
           "lat": 45.105932,
           "lon": 24.370527
+        },
+        {
+          "id": "zsn-iordache-romanescu-last-live-t-0024",
+          "title": "Iordache • Romanescu // Last LIVE Tunes of 2026",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-30",
+          "time": "19:00",
+          "venue": "Green Hours Jazz Cafe",
+          "address": "Calea Victoriei nr. 120, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/iordache-romanescu-last-live-tunes-of-2026/",
+          "description": "As the title says it, we finish yet another year, together with our longtime friends and collaborators Mihai Iordache (sax) and Sorin Romanescu (guitar).",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Green+Hours+Jazz+Cafe+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-iordache-romanescu-last-live-t-0024.jpg",
+          "lat": 44.442886,
+          "lon": 26.09343
         },
         {
           "id": "zsn-orchestra-simfonic-bucure-ti-c-0002",
@@ -73487,6 +74044,54 @@
           "lon": 26.059285
         },
         {
+          "id": "zsn-sear-l-ut-reasc-0016",
+          "title": "Seară lăutărească",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-01-07",
+          "time": "19:00",
+          "venue": "La Mama &#8211; Clubul Țăranului Român",
+          "address": "Șoseaua Kiseleff nr. 3, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/seara-lautareasca-7/",
+          "description": "Rezervă o masă la 0721 102 101 sau rezervați direct prin iaLoc: https://ialoc.ro/.../la-mama-clubul-taranului-rezervari-3344",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=La+Mama+&#8211;+Clubul+Țăranului+Român+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-sear-l-ut-reasc-0016.jpg",
+          "lat": 44.455034,
+          "lon": 26.083518
+        },
+        {
+          "id": "zsn-maria-r-ducanu-n-gr-din-la-ion-0019",
+          "title": "Maria Răducanu • În grădină la Ion",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-01-07",
+          "time": "19:00",
+          "venue": "Green Hours Jazz Cafe",
+          "address": "Calea Victoriei nr. 120, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/maria-raducanu-in-gradina-la-ion/",
+          "description": "Green Hours prezintă: Maria Răducanu • În grădină la Ion",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Green+Hours+Jazz+Cafe+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-maria-r-ducanu-n-gr-din-la-ion-0019.jpg",
+          "lat": 44.442886,
+          "lon": 26.09343
+        },
+        {
           "id": "zsn-deadscape-v-thos-lunastra-enco-0034",
           "title": "Deadscape, Váthos Lunastra @Encore",
           "category": "sport",
@@ -73534,6 +74139,30 @@
           "lat": 44.4345723,
           "lon": 26.0940905,
           "geocode_quality": "nominatim"
+        },
+        {
+          "id": "zsn-ionel-tudorache-0014",
+          "title": "Ionel Tudorache",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-01-08",
+          "time": "21:30",
+          "venue": "14thLANE",
+          "address": "Șoseaua Orhideelor 15d, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/ionel-tudorache-2/",
+          "description": "Vineri, 8 ianuarie, Ionel Tudorache dă tonul primului concert din 2027, cu șansonete, romanțe și cântece de petrecere care ne merg direct la suflet!",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=14thLANE+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-ionel-tudorache-0014.png",
+          "lat": 44.445214,
+          "lon": 26.060161
         },
         {
           "id": "sorina-0732",
@@ -73609,6 +74238,30 @@
           "image": "events-images/zsn-the-music-of-hans-zimmer-0020.jpg",
           "lat": 44.437863,
           "lon": 26.094895
+        },
+        {
+          "id": "zsn-she-edges-live-encore-0036",
+          "title": "+SHE+ & Edges Live @Encore",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-01-09",
+          "time": "19:00",
+          "venue": "Encore Club",
+          "address": "Splaiul Independenței 311, București 030167, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/she-edges-live-at-encore/",
+          "description": "Anul nou începe în forță la Encore cu un concert post-punk/goth marca +SHE+, în deschidere Edges.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Encore+Club+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-she-edges-live-encore-0036.jpg",
+          "lat": 44.443932,
+          "lon": 25.971693
         },
         {
           "id": "sorina-0733",
@@ -73860,6 +74513,30 @@
           "lon": 26.08565
         },
         {
+          "id": "zsn-corina-sirghi-taraf-0015",
+          "title": "Corina Sirghi & Taraf",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-01-15",
+          "time": "21:30",
+          "venue": "14thLANE",
+          "address": "Șoseaua Orhideelor 15d, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/corina-sirghi-taraf/",
+          "description": "Ți-e dor de muzica aceea care te face să zâmbești, să oftezi și să mai comanzi un pahar de vin?",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=14thLANE+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-corina-sirghi-taraf-0015.png",
+          "lat": 44.445214,
+          "lon": 26.060161
+        },
+        {
           "id": "zsn-muzica-pe-n-elesul-tuturor-0005",
           "title": "Muzica pe Înțelesul Tuturor",
           "category": "concert",
@@ -73933,6 +74610,30 @@
           "image": "events-images/zsn-live-ber-ria-valhalla-bac-u-0004.jpg",
           "lat": 46.563748,
           "lon": 26.913259
+        },
+        {
+          "id": "zsn-jukebox-julie-mayaya-0013",
+          "title": "Jukebox & Julie Mayaya",
+          "category": "sport",
+          "vibe": "casual",
+          "date": "2027-01-16",
+          "time": "21:30",
+          "venue": "14thLANE",
+          "address": "Șoseaua Orhideelor 15d, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/jukebox-julie-mayaya/",
+          "description": "Știi momentul acela când începe piesa ta preferată și nu mai poți sta jos? Pregătește-te pentru o seară întreagă de astfel de momente!",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=14thLANE+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-jukebox-julie-mayaya-0013.png",
+          "lat": 44.445214,
+          "lon": 26.060161
         },
         {
           "id": "sorina-0766",
@@ -74063,6 +74764,54 @@
           "image": "events-images/zsn-mozart-viener-orchestra-0018.jpg",
           "lat": 44.437863,
           "lon": 26.094895
+        },
+        {
+          "id": "zsn-johannes-brahms-integrala-muzi-0011",
+          "title": "Johannes Brahms – Integrala muzicii de cameră VI",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-01-17",
+          "time": "19:00",
+          "venue": "Ateneul Român",
+          "address": "Strada Benjamin Franklin Nr. 1-3, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/johannes-brahms-integrala-muzicii-de-camera-vi/",
+          "description": "Emil Vişenescu clarinet, Alina Ionescu alto Mircea Lazăr vioară, Iulia Goiană violă Constantin Borodin violoncel, Andrei Licareț pian",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Ateneul+Român+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-johannes-brahms-integrala-muzi-0011.jpg",
+          "lat": 44.441199,
+          "lon": 26.097882
+        },
+        {
+          "id": "zsn-gershwin-night-o-sear-dedicat--0012",
+          "title": "GERSHWIN NIGHT – o seară dedicată compozitorului George Gershwin",
+          "category": "teatru",
+          "vibe": "intim",
+          "date": "2027-01-17",
+          "time": "19:00",
+          "venue": "Teatrul Evreiesc de Stat",
+          "address": "Str. Dr. Iuliu Barasch nr. 15, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/gershwin-night-o-seara-dedicata-compozitorului-george-gershwin-2/",
+          "description": "George Gershwin (1898–1937) a marcat profund scena muzicală americană de la începutul secolului al XX-lea.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Teatrul+Evreiesc+de+Stat+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-gershwin-night-o-sear-dedicat--0012.jpg",
+          "lat": 44.437711,
+          "lon": 26.097367
         },
         {
           "id": "zsn-joris-teepe-trio-feat-c-t-lin--0120",
@@ -74285,6 +75034,30 @@
           "lon": 26.097882
         },
         {
+          "id": "zsn-impersona-dreamsink-mega-ovis--0039",
+          "title": "Impersona + Dreamsink + Mega Ovis Live",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-01-23",
+          "time": "18:00",
+          "venue": "Encore Club",
+          "address": "Splaiul Independenței 311, București 030167, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/impersona-dreamsink-mega-ovis-live/",
+          "description": "Impersona, alături de Dreamsink și Mega Ovis te așteaptă pe 23 Ianuarie la Encore Club pentru un concert alimentat de zgomote puternice de chitări și tobe și încărcat de energie și emoție!",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Encore+Club+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-impersona-dreamsink-mega-ovis--0039.jpg",
+          "lat": 44.443932,
+          "lon": 25.971693
+        },
+        {
           "id": "zsn-concert-aby-stage-bar-r-mnicu--0013",
           "title": "Concert 𝗕𝗨𝗖𝗢𝗩𝗜𝗡𝗔 & 𝗩𝗜𝗖𝗜𝗜 @Aby Stage Bar, Râmnicu Vâlcea",
           "category": "concert",
@@ -74412,6 +75185,30 @@
           "lat": 44.4361414,
           "lon": 26.102684,
           "geocode_quality": "city_fallback"
+        },
+        {
+          "id": "zsn-stagiunea-de-mar-i-seara-0009",
+          "title": "Stagiunea de marți seara",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-01-26",
+          "time": "19:00",
+          "venue": "Ateneul Român",
+          "address": "Strada Benjamin Franklin Nr. 1-3, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/stagiunea-de-marti-seara-8/",
+          "description": "Ștefana Munteanu violă Cristiana Mihart pian Invitat special Răzvan Popovici violă Program Rebecca Clarke Sonata pentru violă și pian George Enescu Concertstück Frank Bridge Lamentație pentru două viole",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Ateneul+Român+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-stagiunea-de-mar-i-seara-0009.jpg",
+          "lat": 44.441199,
+          "lon": 26.097882
         },
         {
           "id": "zsn-bistri-a-la-dolce-vita-0040",
@@ -74680,6 +75477,30 @@
           "image": "events-images/zsn-pasadena-roof-orchestra-0051.png",
           "lat": 44.441199,
           "lon": 26.097882
+        },
+        {
+          "id": "zsn-aga-live-encore-0033",
+          "title": "AGA Live @Encore",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-01-30",
+          "time": "20:00",
+          "venue": "Encore Club",
+          "address": "Splaiul Independenței 311, București 030167, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/aga-live-at-encore/",
+          "description": "AGA is the artistic project of Alessandro Antolini, composer, performer, drummer and founder of the independent label Drummer Caffè.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Encore+Club+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-aga-live-encore-0033.jpg",
+          "lat": 44.443932,
+          "lon": 25.971693
         },
         {
           "id": "sorina-0739",
@@ -75465,6 +76286,30 @@
           "lon": 26.097882
         },
         {
+          "id": "zsn-mo-tenitorii-rom-niei-muzicale-0007",
+          "title": "Moștenitorii României Muzicale",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-02-17",
+          "time": "19:00",
+          "venue": "Ateneul Român",
+          "address": "Strada Benjamin Franklin Nr. 1-3, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/mostenitorii-romaniei-muzicale-3/",
+          "description": "Sofia Blându violoncel Nicolas Absalom pian Program Ludwig van Beethoven 7 variațiuni pe o temă din opera “Flautul fermecat” de Mozart Robert Schumann Adagio și Allegro",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Ateneul+Român+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-mo-tenitorii-rom-niei-muzicale-0007.jpg",
+          "lat": 44.441199,
+          "lon": 26.097882
+        },
+        {
           "id": "zsn-concert-simfonic-0019",
           "title": "Concert simfonic",
           "category": "concert",
@@ -76010,6 +76855,30 @@
           "geocode_quality": "cache"
         },
         {
+          "id": "zsn-flamenco-night-0005",
+          "title": "Flamenco Night",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-02-28",
+          "time": "19:00",
+          "venue": "Sala Radio București",
+          "address": "General Berthelot nr. 60-64, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/flamenco-night/",
+          "description": "Uitați tot ce credeați că știți despre un concert de flamenco. Ceea ce vă propune Maria Rubi & Band nu este o simplă reprezentație, ci un spectacol complet, plin de forță, divertisment și o conexiune autentică cu publicul.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Sala+Radio+București+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-flamenco-night-0005.jpg",
+          "lat": 44.441225,
+          "lon": 26.084461
+        },
+        {
           "id": "zsn-horia-brenciu-hb-orchestra-de--0002",
           "title": "Horia Brenciu & HB Orchestra – \"De Martisor&#8230; fac ce-mi spune inima\"",
           "category": "teatru",
@@ -76349,6 +77218,30 @@
           "geocode_quality": "city_fallback"
         },
         {
+          "id": "zsn-amadeus-love-stories-0008",
+          "title": "AMADEUS – Love Stories",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-03-13",
+          "time": "19:00",
+          "venue": "Sala Luceafărul",
+          "address": "Strada Ion Ghica nr. 3, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/amadeus-love-stories/",
+          "description": "Pe 13 martie, Amadeus aduce la Sala Luceafărul primul concert dintr-o serie dedicată muzicii de film.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Sala+Luceafărul+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-amadeus-love-stories-0008.jpg",
+          "lat": 44.921651,
+          "lon": 25.998131
+        },
+        {
           "id": "zsn-tarja-turunen-lansare-de-album-0054",
           "title": "Tarja Turunen – lansare de album la Sala Palatului",
           "category": "concert",
@@ -76371,6 +77264,31 @@
           "image": "events-images/zsn-tarja-turunen-lansare-de-album-0054.jpg",
           "lat": 44.437863,
           "lon": 26.094895
+        },
+        {
+          "id": "zsn-the-game-the-documentary-iii-a-0002",
+          "title": "The Game – “The Documentary III” Album Tour",
+          "category": "cinema",
+          "vibe": "intim",
+          "date": "2027-03-16",
+          "time": "18:00",
+          "venue": "Arenele Romane",
+          "address": "Strada Cuțitul de Argint nr. 3, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/the-game-the-documentary-iii-album-tour/",
+          "description": "The Game, unul dintre artiștii emblematici ai scenei rap din Compton, revine cu mult așteptatul album „The Documentary 3”, pe 16 martie 2027, la Arenele Romane (cort încălzit).",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Arenele+Romane+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-the-game-the-documentary-iii-a-0002.png",
+          "lat": 44.412965,
+          "lon": 26.0928334,
+          "geocode_quality": "nominatim"
         },
         {
           "id": "zsn-trei-voci-o-poveste-0007",
@@ -76688,6 +77606,30 @@
           "lon": 26.084461
         },
         {
+          "id": "zsn-concert-vocal-simfonic-0010",
+          "title": "Concert vocal-simfonic",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-04-15",
+          "time": "19:00",
+          "venue": "Ateneul Român",
+          "address": "Strada Benjamin Franklin Nr. 1-3, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/concert-vocal-simfonic-16/",
+          "description": "Orchestra și Corul Filarmonicii George Enescu Solist şi dirijor Javier Perianes",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Ateneul+Român+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-concert-vocal-simfonic-0010.jpg",
+          "lat": 44.441199,
+          "lon": 26.097882
+        },
+        {
           "id": "zsn-marty-friedman-live-drama-in-e-0011",
           "title": "Marty Friedman – Live Drama in Europe @Quantic",
           "category": "concert",
@@ -76712,6 +77654,54 @@
           "lon": 26.059285
         },
         {
+          "id": "zsn-concert-simfonic-0004",
+          "title": "Concert simfonic",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-04-22",
+          "time": "19:00",
+          "venue": "Ateneul Român",
+          "address": "Strada Benjamin Franklin Nr. 1-3, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/concert-simfonic-104/",
+          "description": "Orchestra Filarmonicii George Enescu Dirijor Antonio Méndez Solist Paul Huang Program Felix Mendelssohn Concertul în mi minor pentru vioară şi orchestră, op. 64 Richard Strauss Poemul simfonic Moarte şi Transfiguraţie, op. 24 Maurice Ravel Valsul",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Ateneul+Român+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-concert-simfonic-0004.jpg",
+          "lat": 44.441199,
+          "lon": 26.097882
+        },
+        {
+          "id": "zsn-concert-vocal-simfonic-0006",
+          "title": "Concert vocal-simfonic",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-04-28",
+          "time": "19:00",
+          "venue": "Ateneul Român",
+          "address": "Strada Benjamin Franklin Nr. 1-3, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/concert-vocal-simfonic-17/",
+          "description": "Orchestra și Corul Filarmonicii George Enescu Dirijor Andrea Marcon Solistă Chouchane Siranossian",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Ateneul+Român+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-concert-vocal-simfonic-0006.jpg",
+          "lat": 44.441199,
+          "lon": 26.097882
+        },
+        {
           "id": "zsn-morgan-jay-la-dolce-vita-tour-0005",
           "title": "Morgan Jay – La Dolce Vita Tour",
           "category": "concert",
@@ -76734,6 +77724,30 @@
           "image": "events-images/zsn-morgan-jay-la-dolce-vita-tour-0005.jpg",
           "lat": 44.437863,
           "lon": 26.094895
+        },
+        {
+          "id": "zsn-funiculi-funicula-bucuresti-0003",
+          "title": "FUNICULI FUNICULA – Bucuresti",
+          "category": "teatru",
+          "vibe": "intim",
+          "date": "2027-05-28",
+          "time": "19:00",
+          "venue": "Teatrul de Revistă Constantin Tănase",
+          "address": "Calea Victoriei nr. 33, București, Bucureşti",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/funiculi-funicula-bucuresti/",
+          "description": "Pe 28 mai 2027, de la ora 19.00, Teatrul „Constantin Tănase\" va găzdui concertul , o veritabilă sărbătoare a muzicii italiene, prezentată în cadrul stagiunii Musical Extravaganza, cu tenorul Ștefan von Korch și invitații săi.",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Teatrul+de+Revistă+Constantin+Tănase+Bucureşti",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-funiculi-funicula-bucuresti-0003.webp",
+          "lat": 44.441989,
+          "lon": 26.094227
         }
       ]
     },
@@ -85394,7 +86408,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-daniel-fat-sezatoare-t-0012.jpg",
           "lat": 46.758962,
-          "lon": 23.562761
+          "lon": 23.562761,
+          "past": true
         },
         {
           "id": "zsn-immersive-art-jazz-christmas-e-0086",
@@ -85418,7 +86433,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-immersive-art-jazz-christmas-e-0086.png",
           "lat": 46.777248,
-          "lon": 23.59989
+          "lon": 23.59989,
+          "past": true
         },
         {
           "id": "zsn-blues-n-ajun-1-0032",
@@ -85442,7 +86458,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-blues-n-ajun-1-0032.webp",
           "lat": 46.757182,
-          "lon": 23.593765
+          "lon": 23.593765,
+          "past": true
         },
         {
           "id": "zsn-anais-vacariu-lansare-album-we-0092",
@@ -85466,7 +86483,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-anais-vacariu-lansare-album-we-0092.jpg",
           "lat": 46.7675,
-          "lon": 23.572794
+          "lon": 23.572794,
+          "past": true
         },
         {
           "id": "zsn-anais-vacariu-lansare-album-82-0197",
@@ -85490,7 +86508,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-anais-vacariu-lansare-album-82-0197.jpg",
           "lat": 46.7675,
-          "lon": 23.572794
+          "lon": 23.572794,
+          "past": true
         },
         {
           "id": "zsn-concert-extraordinar-christmas-0167",
@@ -89451,7 +90470,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-vunk-viva-la-vida-0144.jpg",
           "lat": 44.251747,
-          "lon": 28.620972
+          "lon": 28.620972,
+          "past": true
         },
         {
           "id": "zsn-concert-de-cr-ciun-0011",
@@ -91775,7 +92795,8 @@
           "image": "events-images/zsn-craciun-de-poveste-deva-0001.webp",
           "lat": 45.8817402,
           "lon": 22.9008611,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-nidal-colinde-de-cristal-0068",
@@ -91937,7 +92958,8 @@
           "image": "events-images/zsn-concert-de-colinde-drobeta-tur-0096.webp",
           "lat": 44.6236262,
           "lon": 22.6546888,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         }
       ]
     },
@@ -95639,7 +96661,8 @@
           "image": "events-images/zsn-concert-extraordinar-de-cr-ciu-0045.jpg",
           "lat": 47.1617806,
           "lon": 27.6066595,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "zsn-concert-tania-turtureanu-0075",
@@ -97489,7 +98512,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-de-colinde-paula-hrisc-0066.jpg",
           "lat": 47.052844,
-          "lon": 21.936758
+          "lon": 21.936758,
+          "past": true
         },
         {
           "id": "zsn-concert-de-colinde-la-era-park-0063",
@@ -101231,7 +102255,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-de-cr-ciun-2026-jacopo-0001.jpg",
           "lat": 46.225646,
-          "lon": 24.577982
+          "lon": 24.577982,
+          "past": true
         },
         {
           "id": "zsn-concert-de-cr-ciun-2026-johann-0003",
@@ -101256,6 +102281,30 @@
           "image": "events-images/zsn-concert-de-cr-ciun-2026-johann-0003.jpg",
           "lat": 45.790653,
           "lon": 24.147949
+        },
+        {
+          "id": "zsn-concert-de-cr-ciun-2026-jacopo-0043",
+          "title": "Concert de Crăciun 2026: Jacopo Rivani și Iulia Isaev @ Filarmonica de Stat Sibiu",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2026-12-18",
+          "time": "19:00",
+          "venue": "Filarmonica de Stat Sibiu",
+          "address": "Strada Cetății 3-5, Sibiu",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/concert-de-craciun-filarmonica/",
+          "description": "",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Filarmonica+de+Stat+Sibiu+Sibiu",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-concert-de-cr-ciun-2026-jacopo-0043.jpg",
+          "lat": 46.225646,
+          "lon": 24.577982
         },
         {
           "id": "zsn-concertele-de-anul-nou-2026-20-0002",
@@ -102436,7 +103485,8 @@
           "image": "events-images/zsn-doomnezeu-p-neuma-art-rock-caf-0003.png",
           "lat": 47.6393876,
           "lon": 26.2424061,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "zsn-concert-emeric-imre-marius-roj-0062",
@@ -107730,7 +108780,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-live-la-timi-oara-0006.jpg",
           "lat": 45.759722,
-          "lon": 21.23
+          "lon": 21.23,
+          "past": true
         },
         {
           "id": "zsn-madama-butterfly-de-giacomo-pu-0038",
@@ -107754,7 +108805,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-madama-butterfly-de-giacomo-pu-0038.jpg",
           "lat": 45.756034,
-          "lon": 21.225779
+          "lon": 21.225779,
+          "past": true
         },
         {
           "id": "zsn-concert-cargo-0041",
@@ -107778,7 +108830,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-cargo-0041.png",
           "lat": 45.759722,
-          "lon": 21.23
+          "lon": 21.23,
+          "past": true
         },
         {
           "id": "zsn-h-nsel-i-gretel-de-engelbert-h-0040",
@@ -107802,7 +108855,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-h-nsel-i-gretel-de-engelbert-h-0040.jpg",
           "lat": 45.756034,
-          "lon": 21.225779
+          "lon": 21.225779,
+          "past": true
         },
         {
           "id": "zsn-n-lumin-concert-de-cr-ciun-cu--0034",
@@ -111160,7 +112214,8 @@
           "map_url": "https://maps.google.com/?q=Arena+Sportivă+Tudor+Vladimirescu+București",
           "organizer": "stiudelasorina.ro",
           "lat": 44.4268,
-          "lon": 26.1025
+          "lon": 26.1025,
+          "past": true
         },
         {
           "id": "sorina-0090",
@@ -111186,7 +112241,8 @@
           "map_url": "https://maps.google.com/?q=Little+Ones+KIDS-PLAY-CAFE+Voluntari",
           "organizer": "stiudelasorina.ro",
           "lat": 44.4268,
-          "lon": 26.1025
+          "lon": 26.1025,
+          "past": true
         },
         {
           "id": "sorina-0133",
@@ -111496,7 +112552,7 @@
       ]
     }
   ],
-  "last_geocoded": "2026-12-17",
-  "last_recategorized": "2026-12-17",
-  "last_images_sync": "2026-12-17"
+  "last_geocoded": "2026-12-18",
+  "last_recategorized": "2026-12-18",
+  "last_images_sync": "2026-12-18"
 }
