@@ -1575,5 +1575,15 @@
     44.4318945,
     26.1015779,
     "nominatim"
+  ],
+  "Grădina Brukenhalle::brasov": [
+    45.6525105,
+    25.6105654,
+    "city_fallback"
+  ],
+  "Jazz Society Club Galati::bucuresti": [
+    44.4361414,
+    26.102684,
+    "city_fallback"
   ]
 }
