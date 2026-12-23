@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22",
-  "last_scraped": "2026-12-22",
+  "generated_at": "2026-12-23",
+  "last_scraped": "2026-12-23",
   "cities": [
     {
       "slug": "alba-iulia",
@@ -73227,7 +73227,8 @@
           "image": "events-images/zsn-regal-vienez-concert-extraordi-0016.jpg",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "sorina-0702",
@@ -73254,7 +73255,8 @@
           "organizer": "stiudelasorina.ro",
           "lat": 44.455062,
           "lon": 26.0577274,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "zsn-spectacolul-de-colinde-flori-d-0006",
@@ -73278,7 +73280,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-spectacolul-de-colinde-flori-d-0006.jpg",
           "lat": 44.853907,
-          "lon": 24.87662
+          "lon": 24.87662,
+          "past": true
         },
         {
           "id": "zsn-magia-iernii-concert-de-cr-ciu-0128",
@@ -73302,7 +73305,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-magia-iernii-concert-de-cr-ciu-0128.jpg",
           "lat": 44.42797,
-          "lon": 26.0719
+          "lon": 26.0719,
+          "past": true
         },
         {
           "id": "sorina-0706",
@@ -73329,7 +73333,8 @@
           "organizer": "stiudelasorina.ro",
           "lat": 44.4331807,
           "lon": 26.1178526,
-          "geocode_quality": "nominatim"
+          "geocode_quality": "nominatim",
+          "past": true
         },
         {
           "id": "zsn-bosquito-n-concert-bucure-ti-b-0039",
@@ -73353,7 +73358,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-bosquito-n-concert-bucure-ti-b-0039.jpg",
           "lat": 44.476513,
-          "lon": 26.076153
+          "lon": 26.076153,
+          "past": true
         },
         {
           "id": "zsn-cr-ciun-vienez-0032",
@@ -73377,7 +73383,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-cr-ciun-vienez-0032.webp",
           "lat": 44.437863,
-          "lon": 26.094895
+          "lon": 26.094895,
+          "past": true
         },
         {
           "id": "zsn-mozart-on-the-road-0111",
@@ -73401,7 +73408,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-mozart-on-the-road-0111.jpg",
           "lat": 44.441199,
-          "lon": 26.097882
+          "lon": 26.097882,
+          "past": true
         },
         {
           "id": "zsn-9-7-richter-friends-remember-a-0136",
@@ -73425,7 +73433,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-9-7-richter-friends-remember-a-0136.jpg",
           "lat": 44.437414,
-          "lon": 26.059285
+          "lon": 26.059285,
+          "past": true
         },
         {
           "id": "zsn-ioana-ignat-merry-christmas-ed-0002",
@@ -73449,7 +73458,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-ioana-ignat-merry-christmas-ed-0002.png",
           "lat": 44.441225,
-          "lon": 26.084461
+          "lon": 26.084461,
+          "past": true
         },
         {
           "id": "zsn-concert-de-colinde-acas-de-cr--0086",
@@ -73473,7 +73483,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-de-colinde-acas-de-cr--0086.jpg",
           "lat": 44.455034,
-          "lon": 26.083518
+          "lon": 26.083518,
+          "past": true
         },
         {
           "id": "zsn-regal-vienez-concert-extraordi-0010",
@@ -73498,7 +73509,8 @@
           "image": "events-images/zsn-regal-vienez-concert-extraordi-0010.jpg",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "zsn-regal-vienez-0008",
@@ -73522,7 +73534,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-regal-vienez-0008.jpg",
           "lat": 45.699202,
-          "lon": 27.185797
+          "lon": 27.185797,
+          "past": true
         },
         {
           "id": "zsn-orchestra-simfonic-bucure-ti-c-0003",
@@ -73546,7 +73559,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-orchestra-simfonic-bucure-ti-c-0003.png",
           "lat": 44.441199,
-          "lon": 26.097882
+          "lon": 26.097882,
+          "past": true
         },
         {
           "id": "zsn-cargo-christmas-rock-ploie-ti-0013",
@@ -73570,7 +73584,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-cargo-christmas-rock-ploie-ti-0013.webp",
           "lat": 44.913418,
-          "lon": 26.035009
+          "lon": 26.035009,
+          "past": true
         },
         {
           "id": "zsn-improratoriul-de-cr-ciun-0025",
@@ -73594,7 +73609,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-improratoriul-de-cr-ciun-0025.jpg",
           "lat": 44.683562,
-          "lon": 25.774443
+          "lon": 25.774443,
+          "past": true
         },
         {
           "id": "zsn-gospel-christmas-memories-seba-0017",
@@ -73618,7 +73634,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-gospel-christmas-memories-seba-0017.jpg",
           "lat": 44.430552,
-          "lon": 26.07492
+          "lon": 26.07492,
+          "past": true
         },
         {
           "id": "zsn-colind-torii-la-bojdeuc-23-dec-0094",
@@ -73643,7 +73660,8 @@
           "image": "events-images/zsn-colind-torii-la-bojdeuc-23-dec-0094.png",
           "lat": 44.4361414,
           "lon": 26.102684,
-          "geocode_quality": "city_fallback"
+          "geocode_quality": "city_fallback",
+          "past": true
         },
         {
           "id": "sorina-0666",
@@ -89258,7 +89276,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-ada-milea-ora-14-cluj--0033.webp",
           "lat": 46.775324,
-          "lon": 23.58808
+          "lon": 23.58808,
+          "past": true
         },
         {
           "id": "zsn-concert-ada-milea-ora-17-cluj--0007",
@@ -89282,7 +89301,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-ada-milea-ora-17-cluj--0007.webp",
           "lat": 46.775324,
-          "lon": 23.58808
+          "lon": 23.58808,
+          "past": true
         },
         {
           "id": "zsn-georgiana-lobont-stiu-romanii--0009",
@@ -89306,7 +89326,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-georgiana-lobont-stiu-romanii--0009.jpg",
           "lat": 46.767207,
-          "lon": 23.570286
+          "lon": 23.570286,
+          "past": true
         },
         {
           "id": "zsn-concert-ada-milea-cluj-napoca-0006",
@@ -89330,7 +89351,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-concert-ada-milea-cluj-napoca-0006.webp",
           "lat": 46.775324,
-          "lon": 23.58808
+          "lon": 23.58808,
+          "past": true
         },
         {
           "id": "zsn-home-for-christmas-concert-tra-0065",
@@ -89379,6 +89401,30 @@
           "image": "events-images/zsn-corala-b-rb-teasc-armonia-conc-0191.jpg",
           "lat": 46.774714,
           "lon": 23.590197
+        },
+        {
+          "id": "zsn-georgiana-lobont-stiu-romanii--0033",
+          "title": "Georgiana Lobont – Stiu romanii sa colinde",
+          "category": "sport",
+          "vibe": "casual",
+          "date": "2026-12-23",
+          "time": "19:00",
+          "venue": "BTarena",
+          "address": "Aleea Stadionului nr. 4, Cluj-Napoca, Cluj-Napoca",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/georgiana-lobont-stiu-romanii-sa-colinde-2/",
+          "description": "Vă invit cu toată inima la „ȘTIU ROMÂNII SĂ COLINDE”, un concert de Crăciun magic, spectaculos și unic, creat din dorința de a ne întoarce, măcar pentru câteva ore, la frumusețea sărbătorilor de altădată.✨",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=BTarena+Cluj-Napoca",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-georgiana-lobont-stiu-romanii--0033.jpg",
+          "lat": 46.767207,
+          "lon": 23.570286
         },
         {
           "id": "zsn-concert-extraordinar-de-anul-n-0085",
@@ -93771,6 +93817,31 @@
           "image": "events-images/zsn-alexandra-u-urelu-0060.jpg",
           "lat": 44.251747,
           "lon": 28.620972
+        },
+        {
+          "id": "zsn-altar-reborn-tour-constan-a-ro-0086",
+          "title": "ALTAR_Reborn Tour_CONSTANȚA_Rock Halle",
+          "category": "concert",
+          "vibe": "loud",
+          "date": "2027-01-30",
+          "time": "20:00",
+          "venue": "Rock Halle",
+          "address": "Str. Tulcea, Nr. 2, Constanța, Constanţa",
+          "price": "unknown",
+          "price_value": 0,
+          "source": "zilesinopti",
+          "url": "https://zilesinopti.ro/evenimente/altar-reborn-tour-constanta-rock-halle/",
+          "description": "ALTAR începe 2027 în forță, cu turneul REBORN dedicat aniversării a 36 de ani de la înființarea formației!",
+          "highlights": [],
+          "duration": "",
+          "age": "",
+          "tags": [],
+          "map_url": "https://maps.google.com/?q=Rock+Halle+Constanţa",
+          "organizer": "zilesinopti.ro",
+          "image": "events-images/zsn-altar-reborn-tour-constan-a-ro-0086.jpg",
+          "lat": 44.2031585,
+          "lon": 28.6206011,
+          "geocode_quality": "nominatim"
         },
         {
           "id": "zsn-robin-and-the-backstabbers-doo-0041",
@@ -100015,7 +100086,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-fuego-0048.jpg",
           "lat": 47.166263,
-          "lon": 27.579664
+          "lon": 27.579664,
+          "past": true
         },
         {
           "id": "zsn-canaf-band-live-rocknrolla-0095",
@@ -103803,7 +103875,8 @@
           "image": "events-images/zsn-christmas-jam-session-cu-vlad--0096.jpg",
           "lat": 44.8596172,
           "lon": 24.8680968,
-          "geocode_quality": "cache"
+          "geocode_quality": "cache",
+          "past": true
         },
         {
           "id": "zsn-pitesti-holiday-home-rock-10-a-0026",
@@ -104748,7 +104821,8 @@
           "organizer": "zilesinopti.ro",
           "image": "events-images/zsn-a-contemporart-christmas-celes-0029.jpg",
           "lat": 47.792804,
-          "lon": 22.874683
+          "lon": 22.874683,
+          "past": true
         },
         {
           "id": "zsn-concert-extraordinar-de-anul-n-0082",
@@ -116373,7 +116447,8 @@
           "map_url": "https://maps.google.com/?q=Nobelino+București",
           "organizer": "stiudelasorina.ro",
           "lat": 44.4268,
-          "lon": 26.1025
+          "lon": 26.1025,
+          "past": true
         },
         {
           "id": "sorina-0359",
@@ -116402,7 +116477,8 @@
           "map_url": "https://maps.google.com/?q=Arena+Sportivă+Tudor+Vladimirescu+București",
           "organizer": "stiudelasorina.ro",
           "lat": 44.4268,
-          "lon": 26.1025
+          "lon": 26.1025,
+          "past": true
         },
         {
           "id": "sorina-0351",
@@ -116429,7 +116505,8 @@
           "map_url": "https://maps.google.com/?q=Azari+Play+Pipera+București",
           "organizer": "stiudelasorina.ro",
           "lat": 44.4268,
-          "lon": 26.1025
+          "lon": 26.1025,
+          "past": true
         },
         {
           "id": "sorina-0387",
@@ -116606,7 +116683,7 @@
       ]
     }
   ],
-  "last_geocoded": "2026-12-22",
-  "last_recategorized": "2026-12-22",
-  "last_images_sync": "2026-12-22"
+  "last_geocoded": "2026-12-23",
+  "last_recategorized": "2026-12-23",
+  "last_images_sync": "2026-12-23"
 }
