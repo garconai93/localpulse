@@ -134,7 +134,7 @@ a:hover { text-decoration: underline; }
   <p class="lead">Un proiect independent care aduce evenimentele din orașele mari ale României într-un singur feed curat, fără reclame și fără tracking.</p>
 
   <h2>Ce este LocalEvent</h2>
-  <p>LocalEvent este un <strong>agregator independent de evenimente</strong> din România. Colecționăm zilnic evenimente culturale, artistice și de divertisment din <strong>7 orașe mari</strong> — București, Cluj-Napoca, Timișoara, Iași, Constanța, Sibiu, Craiova — și le prezentăm într-un singur feed curat.</p>
+  <p>LocalEvent este un <strong>agregator independent de evenimente</strong> din România. Colecționăm zilnic evenimente culturale, artistice și de divertisment din <strong>toate cele 320 de orașe ale României</strong> și le prezentăm într-un singur feed curat.</p>
 
   <p>Suntem proiect <strong>demonstrativ</strong>, fără scop comercial în prezent. Nu vindem bilete, nu intermediem tranzacții, nu percepem comisioane. Nu afișăm publicitate.</p>
 
@@ -185,20 +185,18 @@ a:hover { text-decoration: underline; }
   <h2>Surse</h2>
   <p>Datele vin din surse publice:</p>
   <ul>
-    <li><a href="https://www.iabilet.ro" target="_blank" rel="noopener">iabilet.ro</a> — platformă de ticketing</li>
-    <li><a href="https://ticketstore.ro" target="_blank" rel="noopener">ticketstore.ro</a> — platformă de ticketing</li>
-    <li><a href="https://www.bilete.ro" target="_blank" rel="noopener">bilete.ro</a> — platformă de ticketing</li>
-    <li><a href="https://zilesinopti.ro" target="_blank" rel="noopener">zilesinopti.ro</a> — cel mai mare agregator cultural din România (național)</li>
-    <li><a href="https://stiudelasorina.ro" target="_blank" rel="noopener">stiudelasorina.ro</a> — calendar de evenimente pentru familii și copii (București)</li>
-    <li>clujtourism.ro — portal turistic Cluj-Napoca</li>
-    <li>litoralpress.ro — agregator de știri Litoral</li>
+    <li><a href="https://ticketstore.ro" target="_blank" rel="noopener">ticketstore.ro</a> și <a href="https://www.startickets.ro" target="_blank" rel="noopener">startickets.ro</a> — ticketing național</li>
+    <li><a href="https://www.bilet.ro" target="_blank" rel="noopener">bilet.ro</a> — ticketing pentru teatre, opere și filarmonici</li>
+    <li><a href="https://eventbook.ro" target="_blank" rel="noopener">eventbook.ro</a> și <a href="https://iticket.ro" target="_blank" rel="noopener">iticket.ro</a> — ticketing</li>
+    <li>programele oficiale: Teatrul Țăndărică, Teatrul Odeon, Teatrul Dramaturgilor Români, Filarmonica Banatul, Filarmonica Botoșani</li>
+    <li><a href="https://zilesinopti.ro" target="_blank" rel="noopener">zilesinopti.ro</a> și <a href="https://stiudelasorina.ro" target="_blank" rel="noopener">stiudelasorina.ro</a> — calendare de evenimente (afișăm doar titlul, data, locul și linkul)</li>
   </ul>
   <p>Pentru bilete, te redirectăm direct la organizator sau platforma de ticketing — <strong>noi nu vindem și nu intermediem nimic</strong>.</p>
 
   <h2>Cum funcționează</h2>
-  <p>Actualizăm evenimentele <strong>zilnic, automat</strong>, prin GitHub Actions. Un script Python scrape-uiază sursele noastre, normalizează datele (dată, categorie, vibe) și le adaugă în <code>events.json</code>. Apoi site-ul se actualizează automat.</p>
+  <p>Actualizăm evenimentele <strong>zilnic, automat</strong>, prin GitHub Actions. Robotul nostru (<code>LocalEventBot</code>) citește datele publice ale surselor, respectă <code>robots.txt</code>, elimină dublurile dintre surse și încadrează evenimentele pe orașe și categorii.</p>
 
-  <p>Evenimentele trecute sunt marcate cu <code>past:true</code> și ascunse automat din feed. Le păstrăm pentru integritatea datelor.</p>
+  <p>Evenimentele trecute și cele anulate dispar automat.</p>
 
   <div class="callout">
     <div class="callout-title">⚠️ Disclaimer despre prețuri</div>
@@ -207,9 +205,9 @@ a:hover { text-decoration: underline; }
 
   <h2>Funcționalități</h2>
   <ul>
-    <li><strong>Detectare automată a orașului</strong> pe baza geolocației (sau alegere manuală din tabs)</li>
+    <li><strong>Detectare automată a orașului</strong> pe baza geolocației (sau alegere din listă)</li>
     <li><strong>Filtre inteligente</strong> — perioadă (Azi / Weekend / 7 zile), preț (Gratuit / Plătit), vibe (Intim / Loud / Casual / Family)</li>
-    <li><strong>Expand pe card</strong> — descrieri, highlights, durată, vârstă, locație, organizator</li>
+    <li><strong>Expand pe card</strong> — descriere, locație, adresă, sursă</li>
     <li><strong>Indicații Maps</strong> — Apple Maps / Google Maps cu rută calculată</li>
     <li><strong>Share</strong> — WhatsApp, Telegram, Email sau copy link</li>
     <li><strong>Multi-language</strong> — Română și Engleză</li>
@@ -229,7 +227,7 @@ a:hover { text-decoration: underline; }
 </main>
 
 <footer class="footer">
-  <div>LocalEvent · agregator demonstrativ de evenimente · septembrie 2026</div>
+  <div>LocalEvent · agregator demonstrativ de evenimente · decembrie 2026</div>
   <div><a href="./privacy.html">Confidențialitate</a> · <a href="./terms.html">Termeni</a> · <a href="./despre.html">Despre</a> · <a href="mailto:contact@localevent.ro">Contact</a></div>
 </footer>
 

@@ -1,7 +1,7 @@
 {
   "name": "LocalEvent — Evenimente în orașul tău",
   "short_name": "LocalEvent",
-  "description": "Agregator de evenimente din 7 orașe din România: filme indie, târguri, expoziții, concerte, workshop-uri, board games.",
+  "description": "Evenimente din toate orașele României: concerte, teatru, stand-up, spectacole pentru copii, expoziții.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

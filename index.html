@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0a0a0f" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
 <title>LocalEvent — ce se întâmplă în orașul tău</title>
-<meta name="description" content="Agregator de evenimente mici din 7 orașe mari din România. Feed unic, filtre inteligente, design 2026.">
+<meta name="description" content="Evenimente din toate orașele României: concerte, teatru, stand-up, spectacole pentru copii, expoziții. Un singur loc, actualizat zilnic.">
 
 <!-- PWA -->
 <link rel="manifest" href="manifest.json">
@@ -353,6 +353,11 @@ h1 .accent {
   white-space: nowrap;
   flex-shrink: 0;
 }
+.city-select { max-width: 240px; font-family: inherit; appearance: auto; }
+.city-select option, .city-select optgroup { background: var(--bg-card); color: var(--text); }
+.more-btn { display: block; margin: 24px auto 0; padding: 12px 24px; font-family: inherit; }
+.near-list { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
+.price-unknown { background: rgba(148, 163, 184, 0.14); color: var(--text-dim); }
 .geo-btn:hover { color: var(--text); border-color: var(--border-strong); }
 .geo-btn.detected { background: var(--success); color: #fff; border-color: var(--success); }
 .geo-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
@@ -1002,6 +1007,8 @@ footer .mono { font-family: 'JetBrains Mono', monospace; }
   .city-tabs::-webkit-scrollbar { display: none; }
   .city-tab { padding: 8px 12px; font-size: 13px; }
   .geo-btn { width: 100%; justify-content: center; }
+  .city-select { max-width: none; }
+  .near-list .geo-btn, .more-btn { width: auto; }
   .feed-title { font-size: 19px; }
 }
 /* ============================================
@@ -1085,7 +1092,7 @@ footer .mono { font-family: 'JetBrains Mono', monospace; }
   <div class="hero-top">
     <div class="eyebrow">
       <span class="eyebrow-dot">●</span>
-      <span id="liveDot" data-i18n="hero_eyebrow">Live · septembrie 2026</span>
+      <span id="liveDot" data-i18n="hero_eyebrow">Live</span>
     </div>
     <button id="searchToggle" class="search-btn" aria-label="Caută evenimente">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
@@ -1101,6 +1108,7 @@ footer .mono { font-family: 'JetBrains Mono', monospace; }
 
   <div class="controls">
     <div class="city-tabs" id="cityTabs" role="tablist"></div>
+    <select id="citySelect" class="geo-btn city-select" aria-label="Alege orașul"></select>
     <button id="geoBtn" class="geo-btn" aria-label="Detectează automat orașul">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v4M12 18v4M2 12h4M18 12h4"></path></svg>
       <span id="geoText">Locația mea</span>
@@ -1123,6 +1131,10 @@ footer .mono { font-family: 'JetBrains Mono', monospace; }
         <button class="filter-chip" data-period="weekend" data-i18n="filter_weekend">Weekend</button>
         <button class="filter-chip" data-period="next7" data-i18n="filter_next7">7 zile</button>
       </div>
+    </div>
+    <div class="filter-row" data-key="categorie">
+      <span class="filter-label" data-i18n="filter_category">Categorie</span>
+      <div class="filter-chips" id="catChips"></div>
     </div>
     <div class="filter-row" data-key="pret">
       <span class="filter-label" data-i18n="filter_price">Preț</span>
@@ -1153,12 +1165,13 @@ footer .mono { font-family: 'JetBrains Mono', monospace; }
     <div class="weekend-icon">⚡</div>
     <div class="weekend-text">
       <div class="weekend-title" id="weekendTitle">— evenimente în weekend</div>
-      <div class="weekend-sub" data-i18n="weekend_sub">Filme indie, târguri, expoziții, board games, workshop-uri</div>
+      <div class="weekend-sub" data-i18n="weekend_sub">Concerte, teatru, spectacole pentru copii, expoziții</div>
     </div>
   </div>
 
   <div id="searchMeta" class="search-results-meta" style="display:none"></div>
   <div id="bento" class="bento"></div>
+  <button id="moreBtn" class="geo-btn more-btn" style="display:none"></button>
   <div id="empty" class="empty" style="display:none">
     <div class="empty-icon">🔍</div>
     <div data-i18n="no_events">Niciun eveniment pentru filtrele astea.</div>
@@ -1207,7 +1220,7 @@ footer .mono { font-family: 'JetBrains Mono', monospace; }
     <a href="mailto:contact@localevent.ro">Contact</a>
   </p>
   <p style="font-size:12px;opacity:0.7">Prețurile și orarul se pot modifica. Verifică pe pagina oficială înainte de a cumpăra bilete.</p>
-  <p style="font-size:12px;opacity:0.7">Agregat din <a href="https://www.iabilet.ro" target="_blank" rel="noopener">iabilet.ro</a>, <a href="https://ticketstore.ro" target="_blank" rel="noopener">ticketstore.ro</a>, <a href="https://www.bilete.ro" target="_blank" rel="noopener">bilete.ro</a>, <a href="https://zilesinopti.ro" target="_blank" rel="noopener">zilesinopti.ro</a>, <a href="https://stiudelasorina.ro" target="_blank" rel="noopener">stiudelasorina.ro</a>, clujtourism.ro, litoralpress.ro</p>
+  <p style="font-size:12px;opacity:0.7">Agregat din <a href="https://ticketstore.ro" target="_blank" rel="noopener">ticketstore.ro</a>, <a href="https://www.startickets.ro" target="_blank" rel="noopener">startickets.ro</a>, <a href="https://www.bilet.ro" target="_blank" rel="noopener">bilet.ro</a>, <a href="https://eventbook.ro" target="_blank" rel="noopener">eventbook.ro</a>, <a href="https://iticket.ro" target="_blank" rel="noopener">iticket.ro</a>, <a href="https://zilesinopti.ro" target="_blank" rel="noopener">zilesinopti.ro</a>, <a href="https://stiudelasorina.ro" target="_blank" rel="noopener">stiudelasorina.ro</a> și programele oficiale ale teatrelor și filarmonicilor.</p>
 </footer>
 
 <script>
@@ -1215,11 +1228,18 @@ footer .mono { font-family: 'JetBrains Mono', monospace; }
    DATA
 ============================================ */
 let DATA = null;
+const ALL = 'toate';        // pseudo-orașul „Toată România”
+const PAGE = 60;            // câte carduri desenăm odată
+const TABS = 12;            // orașele cu cele mai multe evenimente; restul sunt în listă
 
 async function loadData() {
   try {
     const r = await fetch('events.json', { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
     DATA = await r.json();
+    const all = [];
+    for (const c of DATA.cities) for (const e of c.events) { e._city = c; all.push(e); }
+    DATA.all = { slug: ALL, name: '', events: all };
     init();
   } catch (e) {
     document.getElementById('bento').innerHTML =
@@ -1234,9 +1254,11 @@ const state = {
   city: 'bucuresti',
   period: 'all',
   price: null,
+  category: null,
   vibe: null,
   searchQuery: '',
   searchOpen: false,
+  shown: 60,
 };
 
 /* ============================================
@@ -1280,26 +1302,24 @@ function toggleTheme() {
    INIT
 ============================================ */
 function init() {
-  // Render city tabs
-  const tabsEl = document.getElementById('cityTabs');
-  tabsEl.innerHTML = DATA.cities.map(c =>
-    `<button class="city-tab ${c.slug === state.city ? 'active' : ''}" data-city="${c.slug}" role="tab">${c.name}</button>`
-  ).join('');
-
-  // Restore saved city
+  // Orașul: din link (?oras=cluj-napoca), apoi cel salvat, apoi București
+  const known = slug => slug === ALL || DATA.cities.some(c => c.slug === slug);
+  const wanted = new URLSearchParams(location.search).get('oras');
   const saved = localStorage.getItem('localevent_city');
-  if (saved && DATA.cities.find(c => c.slug === saved)) state.city = saved;
-  tabsEl.querySelector(`[data-city="${state.city}"]`)?.classList.add('active');
+  if (wanted && known(wanted)) state.city = wanted;
+  else if (saved && known(saved)) state.city = saved;
 
-  // Bind city tabs
-  tabsEl.addEventListener('click', e => {
+  renderCities();
+  document.getElementById('cityTabs').addEventListener('click', e => {
     const btn = e.target.closest('[data-city]');
-    if (!btn) return;
-    state.city = btn.dataset.city;
-    localStorage.setItem('localevent_city', state.city);
-    tabsEl.querySelectorAll('.city-tab').forEach(x => x.classList.toggle('active', x === btn));
-    render();
+    if (btn) setCity(btn.dataset.city);
   });
+  document.getElementById('citySelect').addEventListener('change', e => { if (e.target.value) setCity(e.target.value); });
+  document.getElementById('empty').addEventListener('click', e => {
+    const btn = e.target.closest('[data-city]');
+    if (btn) setCity(btn.dataset.city);
+  });
+  document.getElementById('moreBtn').addEventListener('click', () => { state.shown += PAGE; render(true); });
 
   // Footer timestamp
   // Footer timestamp (kept for last_scraped reference, not displayed)
@@ -1336,6 +1356,13 @@ function init() {
       }
       render();
     });
+  });
+
+  document.getElementById('catChips').addEventListener('click', e => {
+    const btn = e.target.closest('[data-cat]');
+    if (!btn) return;
+    state.category = state.category === btn.dataset.cat ? null : btn.dataset.cat;
+    render();
   });
 
   // Geo
@@ -1387,6 +1414,59 @@ function init() {
 }
 
 /* ============================================
+   ORAȘE
+============================================ */
+function getCity(slug) {
+  if (slug === ALL) { DATA.all.name = t('all_romania'); return DATA.all; }
+  return DATA.cities.find(c => c.slug === slug);
+}
+
+function setCity(slug) {
+  state.category = null;
+  state.city = slug;
+  localStorage.setItem('localevent_city', slug);
+  const url = new URL(location.href);
+  url.searchParams.set('oras', slug);
+  history.replaceState(null, '', url);
+  renderCities();
+  render();
+}
+
+function upcoming(city) { return city.events.filter(isUpcoming).length; }
+
+function renderCities() {
+  const counts = new Map(DATA.cities.map(c => [c.slug, upcoming(c)]));
+  const top = DATA.cities.filter(c => counts.get(c.slug) > 0)
+    .sort((a, b) => counts.get(b.slug) - counts.get(a.slug)).slice(0, TABS);
+  const current = getCity(state.city);
+  if (state.city !== ALL && !top.includes(current)) top.unshift(current);
+  const tab = (slug, name) =>
+    `<button class="city-tab ${slug === state.city ? 'active' : ''}" data-city="${slug}" role="tab" aria-selected="${slug === state.city}">${escapeHtml(name)}</button>`;
+  document.getElementById('cityTabs').innerHTML = tab(ALL, t('all_romania')) + top.map(c => tab(c.slug, c.name)).join('');
+
+  const byCounty = {};
+  for (const c of DATA.cities) (byCounty[c.county] = byCounty[c.county] || []).push(c);
+  document.getElementById('citySelect').innerHTML = `<option value="">${t('all_cities')} (${DATA.cities.length})</option>` +
+    Object.keys(byCounty).sort((a, b) => a.localeCompare(b, 'ro')).map(j =>
+      `<optgroup label="${escapeHtml(j)}">` + byCounty[j].sort((a, b) => a.name.localeCompare(b.name, 'ro')).map(c =>
+        `<option value="${c.slug}">${escapeHtml(c.name)}${counts.get(c.slug) ? ` (${counts.get(c.slug)})` : ''}</option>`).join('') +
+      '</optgroup>').join('');
+}
+
+function distKm(a, b) {
+  const r = Math.PI / 180, dLat = (b.lat - a.lat) * r, dLon = (b.lon - a.lon) * r;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLon / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+}
+
+function nearestHtml(city) {
+  const near = DATA.cities.filter(c => c !== city && upcoming(c) > 0)
+    .map(c => [c, distKm(city, c)]).sort((a, b) => a[1] - b[1]).slice(0, 5);
+  return `<strong>${escapeHtml(t('no_city_events')(city.name))}</strong><div class="near-list">` +
+    near.map(([c, km]) => `<button class="geo-btn" data-city="${c.slug}">${escapeHtml(c.name)} · ${upcoming(c)} · ${Math.round(km)} km</button>`).join('') + '</div>';
+}
+
+/* ============================================
    GEO
 ============================================ */
 function detectGeo() {
@@ -1399,20 +1479,17 @@ function detectGeo() {
       const { latitude: lat, longitude: lon } = pos.coords;
       let nearest = DATA.cities[0], minDist = Infinity;
       for (const c of DATA.cities) {
-        const d = Math.hypot(c.lat - lat, c.lon - lon);
+        const d = distKm(c, { lat, lon });
         if (d < minDist) { minDist = d; nearest = c; }
       }
-      state.city = nearest.slug;
-      localStorage.setItem('localevent_city', nearest.slug);
-      document.querySelectorAll('.city-tab').forEach(x => x.classList.toggle('active', x.dataset.city === nearest.slug));
+      setCity(nearest.slug);
       btn.classList.add('detected');
       txt.textContent = '✓ ' + nearest.name;
-      setTimeout(() => { btn.classList.remove('detected'); txt.textContent = 'Locația mea'; }, 4000);
-      render();
+      setTimeout(() => { btn.classList.remove('detected'); txt.textContent = t('geo_text'); }, 4000);
     },
     () => {
       txt.textContent = 'Permisiune refuzată';
-      setTimeout(() => { txt.textContent = 'Locația mea'; }, 3000);
+      setTimeout(() => { txt.textContent = t('geo_text'); }, 3000);
     },
     { timeout: 8000, maximumAge: 600000 }
   );
@@ -1421,6 +1498,32 @@ function detectGeo() {
 /* ============================================
    HELPERS
 ============================================ */
+// Data locală, nu UTC: între 00:00 și 03:00 toISOString() dă ziua precedentă
+function isoDay(d) {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
+function isUpcoming(e) {
+  const now = new Date(), today = isoDay(now);
+  if (e.end_date && e.end_date > e.date) return e.end_date >= today;   // expoziții, evenimente pe mai multe zile
+  if (e.date !== today) return e.date > today;
+  if (!e.time) return true;
+  const [h, m] = (e.times ? e.times[e.times.length - 1] : e.time).split(':').map(Number);
+  return h * 60 + m >= now.getHours() * 60 + now.getMinutes();
+}
+
+// Orele rămase azi, sau toate orele pentru zilele următoare
+function nextTimes(e) {
+  const all = e.times || (e.time ? [e.time] : []);
+  const now = new Date();
+  if (e.date !== isoDay(now)) return all;
+  const hm = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
+  return all.filter(x => x >= hm);
+}
+
+// Evenimentul are loc cel puțin o zi în intervalul [from, to]
+function inRange(e, from, to) { return e.date <= to && (e.end_date || e.date) >= from; }
+
 function getWeekendDates() {
   const now = new Date();
   const day = now.getDay();
@@ -1428,7 +1531,7 @@ function getWeekendDates() {
   if (day === 6) { sat = new Date(now); sun = new Date(now); sun.setDate(now.getDate() + 1); }
   else if (day === 0) { sat = new Date(now); sat.setDate(now.getDate() - 1); sun = new Date(now); }
   else { sat = new Date(now); sat.setDate(now.getDate() + (6 - day)); sun = new Date(sat); sun.setDate(sat.getDate() + 1); }
-  return [sat.toISOString().slice(0, 10), sun.toISOString().slice(0, 10)];
+  return [isoDay(sat), isoDay(sun)];
 }
 
 function fmtDate(d) {
@@ -1438,28 +1541,21 @@ function fmtDate(d) {
   return { dow: days[dt.getDay()], day: dt.getDate(), month: months[dt.getMonth()] };
 }
 
+function foldText(s) { return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
 
 function catIcon(c) {
   const map = {
-    concert: '♪', teatru: '◐', standup: '☻', party: '◊', expo: '▣',
-    cinema: '▶', festival: '✦', boardgames: '♟', workshop: '✎',
-    family: '♢', conferinta: '◈', spectacol: '◉', sport: '◇'
+    concert: '♪', teatru: '◐', standup: '☻', party: '◊', expo: '▣', cinema: '▶',
+    festival: '✦', workshop: '✎', family: '♢', conferinta: '◈', sport: '◇'
   };
   return map[c] || '•';
 }
 
-function catLabel(c) {
-  const map = {
-    concert: 'Concert', teatru: 'Teatru', standup: 'Stand-up', party: 'Party',
-    expo: 'Expo', cinema: 'Cinema', festival: 'Festival', boardgames: 'Board Games',
-    workshop: 'Workshop', family: 'Family', conferinta: 'Conferință',
-    spectacol: 'Spectacol', sport: 'Sport'
-  };
-  return map[c] || c;
-}
+function catLabel(c) { return (I18N[state_i18n.lang].cats || {})[c] || c; }
 
 function buildMapsUrl(lat, lon, name, cityName, quality) {
   const ua = navigator.userAgent || '';
@@ -1468,7 +1564,7 @@ function buildMapsUrl(lat, lon, name, cityName, quality) {
   const encoded = encodeURIComponent(name || '');
   // Coords sunt DE ÎNCREDERE doar dacă au fost geocodate cu Nominatim sau vin din cache (nu fallback hardcodat)
   // quality poate fi: 'nominatim' | 'cache' | 'city_fallback' | 'hardcoded' | undefined
-  const trustedCoords = quality === 'nominatim' || quality === 'cache';
+  const trustedCoords = quality === 'source';
   const hasCoords = Number.isFinite(lat) && Number.isFinite(lon) && !(lat === 0 && lon === 0);
   const useCoords = hasCoords && trustedCoords;
   // Query text cu numele locului + oraș (mai precis decât coords generice de oraș)
@@ -1503,45 +1599,43 @@ function vibeLabel(v) {
    FILTER + RENDER
 ============================================ */
 function getEvents() {
-  const city = DATA.cities.find(c => c.slug === state.city);
+  const city = getCity(state.city);
   if (!city) return [];
-  let evs = city.events.slice();
-  const now = new Date();
-  const today = now.toISOString().slice(0, 10);
-  const nowMin = now.getHours() * 60 + now.getMinutes();
-  // Ascunde evenimentele trecute (data trecută SAU ora trecută pentru azi)
-  evs = evs.filter(e => {
-    if (e.past) return false;  // marcat de merge_events.py
-    if (e.date < today) return false;  // dată în trecut
-    if (e.date === today) {
-      // verifică ora
-      const t = (e.time || '00:00').split(':');
-      const evMin = parseInt(t[0] || 0) * 60 + parseInt(t[1] || 0);
-      if (evMin < nowMin) return false;  // ora a trecut azi
-    }
-    return true;
-  });
-  if (state.period === 'today') evs = evs.filter(e => e.date === today);
+  let evs = city.events.filter(isUpcoming);
+  const today = isoDay(new Date());
+  if (state.period === 'today') evs = evs.filter(e => inRange(e, today, today));
   else if (state.period === 'weekend') {
     const [sat, sun] = getWeekendDates();
-    evs = evs.filter(e => e.date === sat || e.date === sun);
+    evs = evs.filter(e => inRange(e, sat < today ? today : sat, sun));
   } else if (state.period === 'next7') {
     const limit = new Date(); limit.setDate(limit.getDate() + 7);
-    const limitStr = limit.toISOString().slice(0, 10);
-    evs = evs.filter(e => e.date >= today && e.date <= limitStr);
+    evs = evs.filter(e => inRange(e, today, isoDay(limit)));
   }
+  // Categoriile disponibile, cu numărul lor, înainte de a filtra după categorie
+  state.cats = {};
+  for (const e of evs) state.cats[e.category] = (state.cats[e.category] || 0) + 1;
+  if (state.category) evs = evs.filter(e => e.category === state.category);
   if (state.price) evs = evs.filter(e => e.price === state.price);
   if (state.vibe) evs = evs.filter(e => e.vibe === state.vibe);
-  evs.sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+  // Evenimentele deja începute (expoziții) stau la ziua de azi, după cele cu oră
+  const key = e => (e.date < today ? today : e.date) + (e.date < today || !e.time ? '99' : nextTimes(e)[0] || e.time);
+  evs.sort((a, b) => key(a).localeCompare(key(b)));
   return evs;
 }
 
-function render() {
+function render(keepPage) {
+  if (!DATA) return;
+  if (keepPage !== true) state.shown = PAGE;
   const evs = getEvents();
-  const city = DATA.cities.find(c => c.slug === state.city);
+  const city = getCity(state.city);
+
+  const chips = Object.entries(state.cats).sort((a, b) => (a[0] === 'altele') - (b[0] === 'altele') || b[1] - a[1]);
+  if (state.category && !state.cats[state.category]) chips.push([state.category, 0]);
+  document.getElementById('catChips').innerHTML = chips.map(([c, n]) =>
+    `<button class="filter-chip ${c === state.category ? 'active' : ''}" data-cat="${c}">${escapeHtml(catLabel(c))} · ${n}</button>`).join('');
 
   // Search filter — primul, ca să-l folosim peste tot mai jos
-  const query = (state.searchQuery || '').trim().toLowerCase();
+  const query = foldText(state.searchQuery || '').trim();
   let displayEvs = evs;
   if (query) {
     displayEvs = evs.filter(e => {
@@ -1551,10 +1645,11 @@ function render() {
         e.description || '',
         e.category || '',
         e.vibe || '',
-        city.name || '',
-        ...(e.tags || []),
-      ].join(' ').toLowerCase();
-      return haystack.includes(query);
+        catLabel(e.category),
+        e._city.name,
+        e._city.county || '',
+      ].join(' ');
+      return query.split(/\s+/).every(w => foldText(haystack).includes(w));
     });
   }
 
@@ -1563,7 +1658,7 @@ function render() {
   let statsBase = evs;  // evs deja exclude trecutul + ora trecută, dar include toate perioadele
   const free = statsBase.filter(e => e.price === 'free').length;
   const [sat, sun] = getWeekendDates();
-  const weekend = statsBase.filter(e => e.date === sat || e.date === sun).length;
+  const weekend = statsBase.filter(e => inRange(e, sat, sun)).length;
   const cats = new Set(statsBase.map(e => e.category)).size;
   document.getElementById('statTotal').textContent = statsBase.length;
   document.getElementById('statFree').textContent = free;
@@ -1571,9 +1666,9 @@ function render() {
   document.getElementById('statCategories').textContent = cats;
 
   // Feed title
-  const periodLabel = { all: 'Toate', today: 'Azi', weekend: 'Weekend', next7: '7 zile' }[state.period];
+  const periodLabel = t({ all: 'filter_all', today: 'filter_today', weekend: 'filter_weekend', next7: 'filter_next7' }[state.period]);
   document.getElementById('feedTitle').textContent = `${city.name} · ${periodLabel}`;
-  document.getElementById('feedCount').textContent = `${displayEvs.length} ${displayEvs.length === 1 ? 'eveniment' : 'evenimente'}`;
+  document.getElementById('feedCount').textContent = `${displayEvs.length} ${t(displayEvs.length === 1 ? 'event_one' : 'event_many')}`;
 
   // Weekend banner
   const banner = document.getElementById('weekendBanner');
@@ -1587,7 +1682,7 @@ function render() {
   if (searchMeta) {
     if (query) {
       searchMeta.style.display = 'block';
-      searchMeta.innerHTML = `${t('search_results_for')} <strong>"${escapeHtml(query)}"</strong> — <strong>${displayEvs.length}</strong> ${displayEvs.length === 1 ? 'eveniment' : 'evenimente'}`;
+      searchMeta.innerHTML = `${t('search_results_for')} <strong>"${escapeHtml(state.searchQuery.trim())}"</strong> — <strong>${displayEvs.length}</strong> ${t(displayEvs.length === 1 ? 'event_one' : 'event_many')}`;
     } else {
       searchMeta.style.display = 'none';
     }
@@ -1596,11 +1691,17 @@ function render() {
   // Bento grid
   const container = document.getElementById('bento');
   const empty = document.getElementById('empty');
+  const more = document.getElementById('moreBtn');
+  const left = displayEvs.length - state.shown;
+  more.style.display = left > 0 ? 'block' : 'none';
+  more.textContent = t('show_more')(Math.min(left, PAGE), left);
   if (displayEvs.length === 0) {
     container.innerHTML = '';
     if (query) {
       // Search-specific empty state
       empty.innerHTML = `<div class="search-empty"><strong>${t('search_no_results_title')}</strong>${t('search_no_results_hint')}</div>`;
+    } else if (state.city !== ALL && upcoming(city) === 0) {
+      empty.innerHTML = nearestHtml(city);
     } else {
       empty.innerHTML = `<strong>${t('no_events')}</strong><div style="margin-top:6px;font-size:13px">${t('no_events_sub')}</div>`;
     }
@@ -1610,30 +1711,34 @@ function render() {
   empty.style.display = 'none';
 
   // First 2 are "featured" (larger)
-  container.innerHTML = displayEvs.map((e, i) => {
+  container.innerHTML = displayEvs.slice(0, state.shown).map((e, i) => {
     const d = fmtDate(e.date);
     const isFeatured = i < 2 && state.period === 'all';
-    const tags = (e.tags || []).map(t => `<span class="event-tag">#${t}</span>`).join('');
+    const h = escapeHtml;
+    const place = state.city === ALL ? `${e.venue}, ${e._city.name}` : e.venue;
+    const until = e.end_date ? fmtDate(e.end_date) : null;
+    const price = e.price === 'free' ? t('price_free') : e.price === 'paid' ? t('price_from')(e.price_value) : t('price_unknown');
+    const cell = (label, value) => value ? `<div class="meta-cell"><span class="meta-cell-label">${t(label)}</span><span class="meta-cell-value">${h(value)}</span></div>` : '';
     return `
-      <article class="event cat-${e.category} vibe-${e.vibe} ${isFeatured ? 'featured' : ''}" data-event-id="${e.id}">
+      <article class="event cat-${e.category} vibe-${e.vibe} ${isFeatured ? 'featured' : ''}" data-event-id="${h(e.id)}">
         <div class="event-stripe"></div>
-        ${e.image ? `<div class="event-image"><img src="${escapeHtml(e.image)}" alt="${escapeHtml(e.title)}" loading="lazy" /></div>` : ''}
+        ${e.image ? `<div class="event-image"><img src="${escapeHtml(e.image)}" alt="" loading="lazy" onerror="this.parentNode.remove()" /></div>` : ''}
         <div class="event-head">
           <span class="event-cat">${catIcon(e.category)} ${catLabel(e.category)}</span>
           <div class="event-date">
             <div class="event-date-day">${d.dow}</div>
             <div class="event-date-big">${d.day} ${d.month}</div>
-            <div class="event-date-time">${e.time}</div>
+            <div class="event-date-time">${until ? `${t('until')} ${until.day} ${until.month}` : h(nextTimes(e).join(' · '))}</div>
           </div>
           <button class="event-share-icon" data-action="share" data-event-id="${e.id}" aria-label="Distribuie evenimentul">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
           </button>
         </div>
-        <h3 class="event-title">${e.title}</h3>
+        <h3 class="event-title">${h(e.title)}</h3>
         <div class="event-meta">
           <div class="event-meta-row">
             <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            ${e.venue}
+            ${h(place)}
           </div>
           <div class="event-meta-row">
             <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
@@ -1641,33 +1746,29 @@ function render() {
           </div>
         </div>
         <div class="event-head-row">
-          <span class="price-pill ${e.price === 'free' ? 'price-free' : 'price-paid'}">${e.price === 'free' ? 'GRATUIT' : e.price_value + ' lei'}</span>
+          <span class="price-pill ${e.price === 'free' ? 'price-free' : e.price === 'paid' ? 'price-paid' : 'price-unknown'}">${price}</span>
           <span class="expand-toggle" aria-hidden="true">
-            <span data-i18n="details">Detalii</span>
+            <span>${t('details')}</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
           </span>
         </div>
         <div class="expand-content">
           <div>
-            <p class="event-description">${e.description}</p>
-            <ul class="event-highlights">
-              ${(e.highlights || []).map(h => `<li>${h}</li>`).join('')}
-            </ul>
+            ${e.description ? `<p class="event-description">${h(e.description)}</p>` : ''}
             <div class="event-meta-grid">
-              <div class="meta-cell"><span class="meta-cell-label" data-i18n="duration">Durată</span><span class="meta-cell-value">${e.duration}</span></div>
-              <div class="meta-cell"><span class="meta-cell-label" data-i18n="age">Vârstă</span><span class="meta-cell-value">${e.age}</span></div>
-              <div class="meta-cell"><span class="meta-cell-label" data-i18n="location">Locație</span><span class="meta-cell-value">${e.venue}</span></div>
-              <div class="meta-cell"><span class="meta-cell-label" data-i18n="organizer">Sursă</span><span class="meta-cell-value">${e.organizer}</span></div>
+              ${cell('location', e.venue)}
+              ${cell('address', e.address)}
+              ${cell('city', `${e._city.name}, ${e._city.county}`)}
+              ${cell('organizer', e.organizer)}
             </div>
-            ${tags ? `<div class="event-tags">${tags}</div>` : ''}
             <div class="event-actions">
-              <a class="event-action primary" href="${e.url}" target="_blank" rel="noopener" data-action="link">
+              <a class="event-action primary" href="${h(e.url)}" target="_blank" rel="noopener" data-action="link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"></path></svg>
-                <span data-i18n="tickets">Bilete / Info</span>
+                <span>${t('tickets')}</span>
               </a>
-              <a class="event-action secondary" href="${buildMapsUrl(e.lat, e.lon, e.venue, city.name, e.geocode_quality)}" target="_blank" rel="noopener" data-action="map">
+              <a class="event-action secondary" href="${h(buildMapsUrl(e.lat, e.lon, e.venue, e._city.name, e.geocode_quality))}" target="_blank" rel="noopener" data-action="map">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12l20-9-9 20-2-9-9-2z"></path></svg>
-                <span data-i18n="directions">Indicații</span>
+                <span>${t('directions')}</span>
               </a>
             </div>
           </div>
@@ -1693,7 +1794,7 @@ function render() {
       const id = btn.dataset.eventId;
       const event = city.events.find(ev => ev.id === id);
       if (!event) return;
-      shareEvent(event, city);
+      shareEvent(event, event._city);
       // Visual feedback: turn green briefly
       btn.classList.add('toast');
       setTimeout(() => btn.classList.remove('toast'), 1200);
@@ -1706,6 +1807,13 @@ function render() {
 ============================================ */
 const I18N = {
   ro: {
+    cats: { concert: 'Concert', teatru: 'Teatru & dans', standup: 'Stand-up', party: 'Party', expo: 'Expo & tururi', cinema: 'Film',
+            festival: 'Festival', workshop: 'Atelier', family: 'Copii', conferinta: 'Conferință', sport: 'Sport', altele: 'Altele' },
+    all_romania: 'Toată România', all_cities: 'Toate orașele', address: 'Adresă', city: 'Oraș', until: 'până',
+    event_one: 'eveniment', event_many: 'evenimente',
+    price_free: 'GRATUIT', price_from: n => `de la ${n} lei`, price_unknown: 'Vezi prețul',
+    show_more: (n, left) => `Arată încă ${n} (din ${left} rămase)`,
+    no_city_events: c => `Încă nu avem evenimente în ${c}. Cele mai apropiate:`,
     hero_eyebrow: 'Live · azi',  // suprascris de JS cu data exactă
     hero_title_html: 'Descoperă ce se întâmplă în <span class="accent">orașul tău</span>',
     hero_lead: 'Concerte, festivaluri, spectacole, târguri și evenimente pentru toate gusturile — toate într-un singur loc.',
@@ -1724,6 +1832,7 @@ const I18N = {
     filter_today: 'Azi',
     filter_weekend: 'Weekend',
     filter_next7: '7 zile',
+    filter_category: 'Categorie',
     filter_price: 'Preț',
     filter_free: 'Gratuit',
     filter_paid: 'Plătit',
@@ -1733,7 +1842,7 @@ const I18N = {
     vibe_casual: 'Casual',
     vibe_family: 'Family',
     weekend_title_count: (n, city) => `${n} evenimente în weekend în ${city}`,
-    weekend_sub: 'Filme indie, târguri, expoziții, board games, workshop-uri',
+    weekend_sub: 'Concerte, teatru, spectacole pentru copii, expoziții',
     details: 'Detalii',
     duration: 'Durată',
     age: 'Vârstă',
@@ -1747,6 +1856,13 @@ const I18N = {
     loading_error: 'Nu pot încărca evenimentele. Reîncarcă pagina.',
   },
   en: {
+    cats: { concert: 'Concert', teatru: 'Theatre & dance', standup: 'Stand-up', party: 'Party', expo: 'Expo & tours', cinema: 'Film',
+            festival: 'Festival', workshop: 'Workshop', family: 'Kids', conferinta: 'Conference', sport: 'Sport', altele: 'Other' },
+    all_romania: 'All Romania', all_cities: 'All cities', address: 'Address', city: 'City', until: 'until',
+    event_one: 'event', event_many: 'events',
+    price_free: 'FREE', price_from: n => `from ${n} lei`, price_unknown: 'See price',
+    show_more: (n, left) => `Show ${n} more (of ${left} left)`,
+    no_city_events: c => `No events in ${c} yet. The closest ones:`,
     hero_eyebrow: 'Live · today',  // overridden by JS with exact date
     hero_title_html: 'Discover what\'s happening in <span class="accent">your city</span>',
     hero_lead: 'Concerts, festivals, shows, fairs and events for all tastes — all in one place.',
@@ -1760,6 +1876,7 @@ const I18N = {
     filter_today: 'Today',
     filter_weekend: 'Weekend',
     filter_next7: '7 days',
+    filter_category: 'Category',
     filter_price: 'Price',
     filter_free: 'Free',
     filter_paid: 'Paid',
@@ -1769,7 +1886,7 @@ const I18N = {
     vibe_casual: 'Casual',
     vibe_family: 'Family',
     weekend_title_count: (n, city) => `${n} events this weekend in ${city}`,
-    weekend_sub: 'Indie films, fairs, exhibitions, board games, workshops',
+    weekend_sub: 'Concerts, theatre, kids shows, exhibitions',
     details: 'Details',
     duration: 'Duration',
     age: 'Age',
@@ -1855,8 +1972,10 @@ function applyI18nInner() {
   document.querySelectorAll('[data-i18n="vibe_casual"]').forEach(el => el.textContent = t('vibe_casual'));
   document.querySelectorAll('[data-i18n="vibe_family"]').forEach(el => el.textContent = t('vibe_family'));
   document.querySelector('[data-i18n="weekend_sub"]').textContent = t('weekend_sub');
-  document.querySelector('[data-i18n="no_events"]').textContent = t('no_events');
-  document.querySelector('[data-i18n="no_events_sub"]').textContent = t('no_events_sub');
+  const setText = (k) => { const el = document.querySelector(`[data-i18n="${k}"]`); if (el) el.textContent = t(k); };
+  setText('no_events');
+  setText('filter_category');
+  setText('no_events_sub');
   document.querySelector('[data-i18n="search_btn"]').textContent = t('search_btn');
   document.querySelector('[data-i18n-ph="search_placeholder"]').placeholder = t('search_placeholder');
   // Update lang toggle visual
@@ -1879,7 +1998,7 @@ function initLang() {
     state_i18n.lang = state_i18n.lang === 'ro' ? 'en' : 'ro';
     localStorage.setItem('localevent_lang', state_i18n.lang);
     applyI18n();
-    render();
+    if (DATA) { renderCities(); render(); }
   });
 }
 
@@ -1890,8 +2009,8 @@ function buildShareText(event, city) {
   const url = event.url;
   const isRO = state_i18n.lang === 'ro';
   const text = isRO
-    ? `${event.title}\n${event.date} la ${event.time} @ ${event.venue}, ${city.name}\n\nVezi detalii pe LocalEvent.ro`
-    : `${event.title}\n${event.date} at ${event.time} @ ${event.venue}, ${city.name}\n\nSee details on LocalEvent.ro`;
+    ? `${event.title}\n${event.date}${event.time ? ' la ' + nextTimes(event).join(', ') : ''} @ ${event.venue}, ${city.name}\n\nVezi detalii pe LocalEvent.ro`
+    : `${event.title}\n${event.date}${event.time ? ' at ' + nextTimes(event).join(', ') : ''} @ ${event.venue}, ${city.name}\n\nSee details on LocalEvent.ro`;
   return { text, url };
 }
 
@@ -1925,6 +2044,8 @@ function showShareModal(event, city) {
   modal.style.display = 'grid';
   document.body.style.overflow = 'hidden';
 
+  modal._share = { text, url };
+
   // Bind close handlers (once)
   if (!modal.dataset.bound) {
     modal.dataset.bound = 'true';
@@ -1942,7 +2063,7 @@ function showShareModal(event, city) {
     });
     // Copy button (full text + url)
     document.getElementById('shareCopy').addEventListener('click', () => {
-      const fullText = text + '\n' + url;
+      const fullText = modal._share.text + '\n' + modal._share.url;
       copyToClipboard(fullText).then(ok => {
         const btn = document.getElementById('shareCopy');
         btn.classList.add('copied');
@@ -1957,7 +2078,7 @@ function showShareModal(event, city) {
     });
     // Link copy button
     document.getElementById('shareLinkCopy').addEventListener('click', () => {
-      copyToClipboard(url).then(ok => {
+      copyToClipboard(modal._share.url).then(ok => {
         const btn = document.getElementById('shareLinkCopy');
         btn.classList.add('copied');
         const orig = btn.textContent;
@@ -2006,6 +2127,7 @@ function shareEvent(event, city) {
    SERVICE WORKER REGISTRATION + UPDATE PROMPT
 ============================================ */
 if ('serviceWorker' in navigator) {
+  const hadController = !!navigator.serviceWorker.controller;
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('./sw.js')
       .then(reg => {
@@ -2029,7 +2151,8 @@ if ('serviceWorker' in navigator) {
         });
 
         // Handle controllerchange — reload to pick up new version
-        let refreshing = false;
+        // La prima vizită nu exista un worker, deci nu e nimic de reîncărcat
+        let refreshing = !hadController;
         navigator.serviceWorker.addEventListener('controllerchange', () => {
           if (refreshing) return;
           refreshing = true;

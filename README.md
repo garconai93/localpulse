@@ -1,76 +1,43 @@
 # LocalEvent
 
-**LocalEvent** — agregator de evenimente mici din 7 orașe mari din România (București, Cluj-Napoca, Timișoara, Iași, Constanța, Sibiu, Craiova) + orașe limitrofe (Voluntari, Otopeni, Clinceni).
+[localevent.ro](https://localevent.ro): evenimente din toate cele 320 de orașe ale României, actualizate zilnic. Site static (GitHub Pages), fără server.
 
-În loc să cauți pe 12 surse (FB Events, IG, site-uri locale, Eventbrite), LocalEvent îți dă un singur feed curat, cu filtre pe dată, preț și vibe.
+## Cum funcționează
 
-## Funcționalități MVP
+`.github/workflows/daily-events.yml` rulează zilnic:
 
-- ✅ **10 orașe** cu evenimente reale din septembrie 2026 (colectate automat din 6 surse)
-- ✅ **Detectare automată a orașului** pe baza geolocației (haversine pe lat/lon)
-- ✅ **Dropdown manual** pentru schimbare oraș
-- ✅ **Filtre** — perioadă (azi / weekend / 7 zile / toate), preț (gratuit / plătit), vibe (intim / loud / casual / family)
-- ✅ **Salvare automată** a orașului ales (localStorage)
-- ✅ **Statistici live** — total, gratis, weekend, categorii
-- ✅ **Mobile-first responsive** cu dark mode premium
-- ✅ **Auto-update zilnic** prin GitHub Actions (workflow `daily-events.yml`)
+1. `scripts/update_events.py` citește sursele, recunoaște orașul, stabilește categoria, elimină dublurile și scrie `events.json`.
+2. `scripts/update_images.py` face miniaturi WebP pentru evenimentele viitoare și șterge pozele nefolosite.
+3. `scripts/check_events.py` verifică rezultatul. Dacă e ceva greșit, nu se publică nimic și rămân datele de ieri.
 
-## Surse agregate
+Dacă o sursă nu răspunde, se păstrează evenimentele ei viitoare din rularea anterioară.
 
-| Sursă | Tip | Acoperire | Evenimente (sept 2026) |
-|---|---|---|---|
-| **iabilet.ro** | ticketing | Național | ~50 |
-| **bilete.ro** | ticketing | Național | ~10 |
-| **ticketstore.ro** | ticketing | Național | mic |
-| **litoralpress.ro** | știri/evenimente | Litoral | ~3 |
-| **clujtourism.ro** | turism | Cluj-Napoca | ~1 |
-| **stiudelasorina.ro** | calendar familii | București + Ilfov | ~500 |
+## Surse
 
-## Stack
+| Sursă | Ce afișăm |
+|---|---|
+| ticketstore.ro, startickets.ro, bilet.ro, eventbook.ro, iticket.ro | tot, cu miniatură și scurt fragment din descriere |
+| teatrultandarica.ro, teatrul-odeon.ro, filarmonicabanatul.ro, teatruldramaturgilor.ro, filarmonicabotosani.ro | tot |
+| zilesinopti.ro, stiudelasorina.ro | doar titlu, dată, loc și link (`facts_only`), pentru că termenii lor rezervă conținutul |
 
-- HTML/CSS/JS vanilla (zero build tools)
-- `events.json` static, încărcat via `fetch`
-- GitHub Pages hosting
-- GitHub Actions pentru auto-update zilnic (Python + requests + BeautifulSoup)
+O sursă se oprește din `SOURCES`, în `scripts/update_events.py`, cu `"enabled": False`.
+iabilet.ro nu este inclus: termenii lui (art. 27.3) interzic preluarea conținutului fără acord scris.
 
-## Demo
+## Dubluri și categorii
 
-https://garconai93.github.io/localpulse/  →  https://localevent.ro
+- Două evenimente sunt același dacă au același oraș, aceeași zi, oră apropiată și titluri care se potrivesc (sau aceeași sală și oră). Câștigă casa de bilete, nu agregatorul.
+- Orele diferite ale aceluiași spectacol, în aceeași zi și în același loc, stau pe un singur card (`times`).
+- Categoria vine din categoria oficială a sursei; titlul o corectează doar când spune clar altceva (copii, stand-up, sport).
 
-## Cum funcționează update-ul automat
+## Rulare locală
 
-Workflow-ul `.github/workflows/daily-events.yml` rulează zilnic la 06:00 UTC (08:00 RO):
-
-1. `scripts/fetch_events.py` — scrape iabilet pentru cele 7 orașe
-2. `scripts/fetch_stiudelasorina.py` — TEC REST API pentru stiudelasorina.ro
-3. `scripts/merge_events.py` — combină datele noi cu `events.json`, marchează evenimentele trecute ca `past:true`
-4. Commit + push automat dacă `events.json` s-a schimbat
-5. GitHub Pages rebuild automat → site live în 1-2 minute
-
-## Cum adaugi manual evenimente
-
-Editează `events.json` și adaugă obiect nou în array-ul `events` al orașului dorit:
-
-```json
-{
-  "id": "buc-011",
-  "title": "Titlu eveniment",
-  "category": "concert",
-  "vibe": "loud",
-  "date": "2026-09-20",
-  "time": "21:00",
-  "venue": "Sala X",
-  "price": "paid",
-  "price_value": 100,
-  "source": "manual",
-  "url": "https://..."
-}
+```
+pip install -r scripts/requirements.txt
+python scripts/update_events.py --only bilet.ro --limit 20
+python scripts/update_images.py && python scripts/check_events.py
+python -m http.server
 ```
 
-Categorii acceptate: `concert`, `teatru`, `standup`, `party`, `expo`, `cinema`, `festival`, `boardgames`, `workshop`, `family`, `conferinta`, `spectacol`, `sport`, `atelier`, `film`, `expozitie`, `targ`, `outdoor`.
+Link direct către un oraș: `https://localevent.ro/?oras=cluj-napoca`
 
-Vibe-uri acceptate: `intim`, `loud`, `casual`, `family`.
-
-## License
-
-MIT
+Coordonate: [baza-de-date-localitati-romania](https://github.com/catalin87/baza-de-date-localitati-romania), corectate cu [GeoNames](https://www.geonames.org) (CC BY 4.0).

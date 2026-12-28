@@ -8,21 +8,19 @@
  * - Notify clients when update is available
  */
 
-const VERSION = '2.1.3';
+const VERSION = '3.0.0';
 const CACHE_NAME = `localevent-v${VERSION}`;
 const RUNTIME_CACHE = `localevent-runtime-v${VERSION}`;
 
 const PRECACHE_URLS = [
   './',
   './index.html',
-  './events.json',
   './manifest.json',
   './icons/icon.svg',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './privacy.html',
   './terms.html',
-  './events-images/',
 ];
 
 self.addEventListener('install', event => {
