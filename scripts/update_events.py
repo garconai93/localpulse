@@ -42,6 +42,7 @@ RECHECK_DAYS = 5        # reverificăm o pagină neschimbată la atâtea zile
 
 # facts_only: termenii site-ului rezervă textele și pozele, deci păstrăm doar
 # faptele (titlu, dată, loc) și linkul către sursă.
+# zilesinopti și stiudelasorina sunt oprite: termenii lor interzic preluarea fără acord scris.
 # enabled=False oprește sursa, iar evenimentele ei dispar la următoarea rulare.
 SOURCES = {
     "ticketstore":    {"label": "ticketstore.ro",    "enabled": True,  "facts_only": False},
@@ -52,8 +53,8 @@ SOURCES = {
     "tandarica":      {"label": "teatrultandarica.ro", "enabled": True, "facts_only": False},
     "odeon":          {"label": "teatrul-odeon.ro",  "enabled": True,  "facts_only": False},
     "institutii":     {"label": "program oficial",   "enabled": True,  "facts_only": False},
-    "zilesinopti":    {"label": "zilesinopti.ro",    "enabled": True,  "facts_only": True},
-    "stiudelasorina": {"label": "stiudelasorina.ro", "enabled": True,  "facts_only": True},
+    "zilesinopti":    {"label": "zilesinopti.ro",    "enabled": False, "facts_only": True},
+    "stiudelasorina": {"label": "stiudelasorina.ro", "enabled": False, "facts_only": True},
 }
 RANK = {name: i for i, name in enumerate(SOURCES)}
 

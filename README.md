@@ -18,10 +18,9 @@ Dacă o sursă nu răspunde, se păstrează evenimentele ei viitoare din rularea
 |---|---|
 | ticketstore.ro, startickets.ro, bilet.ro, eventbook.ro, iticket.ro | tot, cu miniatură și scurt fragment din descriere |
 | teatrultandarica.ro, teatrul-odeon.ro, filarmonicabanatul.ro, teatruldramaturgilor.ro, filarmonicabotosani.ro | tot |
-| zilesinopti.ro, stiudelasorina.ro | doar titlu, dată, loc și link (`facts_only`), pentru că termenii lor rezervă conținutul |
 
 O sursă se oprește din `SOURCES`, în `scripts/update_events.py`, cu `"enabled": False`.
-iabilet.ro nu este inclus: termenii lui (art. 27.3) interzic preluarea conținutului fără acord scris.
+iabilet.ro, zilesinopti.ro și stiudelasorina.ro nu sunt folosite: termenii lor interzic preluarea conținutului fără acord scris. Pentru ultimele două codul există și se pornește cu `"enabled": True` după ce primim acordul.
 
 ## Dubluri și categorii
 
