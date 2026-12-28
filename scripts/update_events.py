@@ -21,6 +21,7 @@ import threading
 import time
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor
+from difflib import SequenceMatcher
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib import robotparser
@@ -200,7 +201,7 @@ RULES = [
     ("expo", r"expozitie|expozitii|vernisaj|muzeu\w*|targ|targul|galerie|tur (cu ghid|ghidat)|guided tour"),
     ("conferinta", r"conferint\w+|summit|dezbatere|lansare de carte|simpozion|vizionarii"),
     ("workshop", r"workshop|atelier|ateliere|masterclass|curs|degustare"),
-    ("party", r"party|petrecere\w*|revelion\w*"),
+    ("party", r"party|nye|new year s eve|petrecere\w*|revelion\w*"),
     ("teatru", r"teatru|piesa|comedi[ea]|drama|monolog|one (wo)?man show|caragiale|shakespeare|cehov|moliere|musical|opera(?! rock)|opereta|balet|ballet|lacul lebedelor|spargatorul de nuci|la traviata|tosca|carmen|nabucco|rigoletto|liliacul|dans|circ"),
     ("concert", r"concert\w*|recital|simfonic\w*|jazz|rock|folk|live|orchestr\w+|filarmonic\w*|tribute|turneu|quartet|trio|dj|colinde|lansare (de )?(album|single|ep)|band|gospel"),
 ]
@@ -616,11 +617,13 @@ FETCH = {"ticketstore": src_ticketstore, "startickets": src_startickets, "bilet.
 
 # ---------------------------------------------------------------- deduplicare
 STOP = set("de la in si cu pe un o din al a ale lui the and at spectacol spectacolul concert concertul live turneu "
-           "bilete teatru teatrul premiera show extraordinar regia sala ora orele 2026 2027 2028".split())
+           "bilete teatru teatrul premiera show extraordinar regia sala ora orele 2026 2027 2028 "
+           "ianuarie februarie martie aprilie mai iunie iulie august septembrie octombrie noiembrie decembrie".split())
 
 
 def tokens(e, town_words):
-    return {w for w in fold(e["title"]).split() if w not in STOP and w not in town_words and len(w) > 1}
+    return {w for w in fold(e["title"]).split() if w not in STOP and w not in town_words
+            and (len(w) > 1 and not re.fullmatch(r"[0-3]?\d", w))}
 
 
 def minutes(t):
@@ -645,13 +648,20 @@ def dedupe(events, places):
         a, ta, va = tokens(e, tw), minutes(e["time"]), fold(e["venue"])
         dup = None
         for b, tb, vb, kept in g:
+            cross = e["source"] != kept["source"]
+            soft = SOURCES[e["source"]]["facts_only"]          # e vine dintr-un agregator
+            same_title = fold(e["title"]).replace(" ", "") == fold(kept["title"]).replace(" ", "")
             if ta is not None and tb is not None and abs(ta - tb) > 60:
                 # agregatoarele greșesc uneori ora; casa de bilete are prioritate
-                if SOURCES[e["source"]]["facts_only"] and not SOURCES[kept["source"]]["facts_only"] \
-                        and fold(e["title"]) == fold(kept["title"]):
+                close = len(a & b) >= 2 and len(a & b) / min(len(a), len(b)) >= 0.75 and same_place(va, vb)
+                if cross and soft and (same_title or close):
                     dup = kept
                     break
                 continue
+            if cross and SequenceMatcher(None, fold(e["title"]).replace(" ", ""),
+                                         fold(kept["title"]).replace(" ", "")).ratio() >= 0.9:
+                dup = kept
+                break
             common = len(a & b) / max(1, min(len(a), len(b)))
             same_hour = ta is not None and ta == tb
             if (common >= 0.75 and (len(a & b) >= 2 or same_hour)) or \
@@ -668,6 +678,27 @@ def dedupe(events, places):
             continue
         g.append((a, ta, va, e))
         out.append(e)
+    return out
+
+
+def merge_days(events):
+    """Expoziție sau experiență deschisă zile la rând: un card „până la”, nu unul pe zi."""
+    g = {}
+    for e in events:
+        g.setdefault((e["source"], e["url"], fold(e["title"]), fold(e["venue"])), []).append(e)
+    out = []
+    for evs in g.values():
+        days = sorted({e["date"] for e in evs})
+        first_day, last = date.fromisoformat(days[0]), max(e.get("end_date") or e["date"] for e in evs)
+        dense = len(days) / ((date.fromisoformat(days[-1]) - first_day).days + 1) >= 0.5
+        expo = evs[0]["category"] == "expo"
+        if dense and (len(days) >= 3 and expo or len(days) >= 6 and evs[0]["category"] != "cinema"
+                      and len({e["time"] for e in evs}) == 1):
+            e = min(evs, key=lambda e: (e["date"], e["time"]))
+            e["end_date"] = last
+            out.append(e)
+        else:
+            out += evs
     return out
 
 
@@ -756,7 +787,7 @@ def main():
 
     # memoria robotului: tot ce s-a găsit, înainte de eliminarea dublurilor
     state["raw"] = [dict(e) for e in events]
-    events = merge_times(dedupe(events, places))
+    events = merge_times(dedupe(merge_days(events), places))
     unify(events, places)
     before = sum(1 for c in prev["cities"] for e in c["events"] if alive(e))
     if len(events) < 50 or (not only and before > 200 and len(events) < before * 0.4):
