@@ -9,6 +9,7 @@
 1. `scripts/update_events.py` citește sursele, recunoaște orașul, stabilește categoria, elimină dublurile și scrie `events.json`.
 2. `scripts/update_images.py` face miniaturi WebP pentru evenimentele viitoare și șterge pozele nefolosite.
 3. `scripts/check_events.py` verifică rezultatul. Dacă e ceva greșit, nu se publică nimic și rămân datele de ieri.
+4. `scripts/update_sitemap.py` scrie `sitemap.xml` pentru Google.
 
 Dacă o sursă nu răspunde, se păstrează evenimentele ei viitoare din rularea anterioară.
 

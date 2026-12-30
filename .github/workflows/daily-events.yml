@@ -35,11 +35,14 @@ jobs:
       - name: Verifică datele
         run: python scripts/check_events.py 2>&1 | tee -a raport.txt; exit ${PIPESTATUS[0]}
 
+      - name: Sitemap
+        run: python scripts/update_sitemap.py 2>&1 | tee -a raport.txt; exit ${PIPESTATUS[0]}
+
       - name: Publică
         run: |
           git config user.name "Garcon Bot"
           git config user.email "garcon@garconai.dev"
-          git add events.json events-images scripts/data/stare.json
+          git add events.json sitemap.xml events-images scripts/data/stare.json
           if git diff --cached --quiet; then echo "Nimic nou"; exit 0; fi
           git commit -qm "🤖 Evenimente $(TZ=Europe/Bucharest date +%F)"
           git pull --rebase -q origin "$GITHUB_REF_NAME"
